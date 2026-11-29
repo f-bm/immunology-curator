@@ -149,11 +149,12 @@ RÉPONDS EXCLUSIVEMENT AVEC UN OBJET JSON VALIDE respectant ce schéma :
             client = genai.Client(api_key=gemini_key)
 
             candidate_models = [
-                "gemini-3.1-flash-lite",
-                "gemini-3.8-flash",
-                "gemini-3.1-pro-preview",
-                "gemini-flash-latest",
+                "gemini-4-neon",
+                "gemini-4-carbon",
                 "gemini-pro-latest",
+                "gemini-flash-latest",
+                "gemini-3.8-flash",
+                "gemini-3.1-flash-lite",
             ]
 
             response = None
