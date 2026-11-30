@@ -1,0 +1,180 @@
+{
+  "week": "2026-W48",
+  "date": "2026-11-30T07:20:44.516328",
+  "classified_articles": [
+    {
+      "title": "L'inflammation cellulaire autonome dans le syndrome VEXAS est médiée par la défaillance de l'ERAD et l'activation de la voie cGAS-STING",
+      "original_title": "Cell-autonomous inflammation in VEXAS is mediated by ERAD failure and cGAS-STING.",
+      "journal": "Nature cell biology",
+      "impact_factor_est": "IF ~17-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104018/",
+      "doi": "10.1038/s41556-026-02122-4",
+      "pmcid": "10408261",
+      "section": "Insuffisances médullaires et phénocopies",
+      "disease_or_topic": "Syndrome VEXAS",
+      "take_home_messages": [
+        "La perte d'activité cytoplasmique d'UBA1 perturbe de façon convergente la dégradation associée au réticulum endoplasmique (ERAD) et l'homéostasie mitochondriale dans les cellules myéloïdes matures.",
+        "L'accumulation de STING (substrat de l'ERAD) couplée à la fuite cytosolique d'ADN mitochondrial déclenche une signalisation cGAS-STING autonome responsable de l'orage multi-cytokinique.",
+        "L'inhibition pharmacologique de STING ou la prévention de la fuite d'ADN mitochondrial éteint l'inflammation dans les cellules myéloïdes de patients VEXAS, ouvrant une nouvelle piste thérapeutique ciblée."
+      ],
+      "context": "Le syndrome VEXAS est une maladie auto-inflammatoire sévère de l'adulte liée à des mutations somatiques hypomorphes d'UBA1 réduisant l'activité cytoplasmique de l'enzyme initiatrice E1 de l'ubiquitination. Les mécanismes reliant directement ce déficit enzymatique à l'activation inflammatoire intrinsèque des cellules myéloïdes matures demeuraient jusqu'ici élusifs. Cette étude combine des approches multi-omiques, biochimiques et de biologie cellulaire sur modèles expérimentaux et cellules primaires de patients pour élucider cette cascade physiopathologique.",
+      "key_findings": [
+        "La diminution de l'activité cytoplasmique d'UBA1 entraîne un défaut préférentiel de chargement des enzymes E2 impliquées dans l'ERAD, expliquant les vacuoles dérivées du réticulum endoplasmique et l'activation de la réponse aux protéines mal repliées (UPR).",
+        "La défaillance de l'ERAD conduit à une accumulation intracellulaire anormale de STING, qui est un substrat physiologique de cette voie de dégradation.",
+        "Parallèlement, le dysfonctionnement mitochondrial induit une fuite d'ADN mitochondrial dans le cytosol, activant le senseur cGAS puis la signalisation dépendante de STING et la production de cytokines pro-inflammatoires.",
+        "L'inhibition de STING ou la réversion de la fuite d'ADN mitochondrial résout l'inflammation multi-cytokinique dans les modèles VEXAS et les cellules myéloïdes dérivées de patients."
+      ],
+      "clinical_practice": "Ces travaux fournissent un rationnel mécanistique solide pour positionner les inhibiteurs de STING et les modulateurs de la perméabilité mitochondriale comme futures biothérapies ciblées dans le VEXAS, au-delà des corticoïdes, des inhibiteurs de JAK ou de l'azacitidine. En pratique diagnostique et translationnelle, ils renforcent la pertinence de l'exploration de la signature interféron de type I et des voies cGAS-STING dans l'évaluation des formes réfractaires.",
+      "gene_pathway": "UBA1 (mutations somatiques) — Ubiquitination, voie ERAD / UPR, homéostasie mitochondriale et signalisation cGAS-STING",
+      "iuis_dest_id": "41e27562-91a0-81c6-9b48-f582989dda5d",
+      "iuis_dest_type": "iuis_row",
+      "iuis_dest_name": "VEXAS syndrome (Vacuoles, E1 enzyme, X-linked, Autoinflammatory, Somatic)",
+      "iuis_table_name": "10. Phenocopies of IEI"
+    },
+    {
+      "title": "Morphologie, histopathologie et réponses thérapeutiques du spectre cutané du syndrome de Yao : revue systématique",
+      "original_title": "Morphology, Histopathology, and Treatments in Cutaneous Spectrum of Yao Syndrome: A Systematic Review.",
+      "journal": "JAMA dermatology",
+      "impact_factor_est": "IF ~11.5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084283/",
+      "doi": "10.1001/jamadermatol.2026.4954",
+      "pmcid": "",
+      "section": "Maladies auto-inflammatoires",
+      "disease_or_topic": "Syndrome de Yao (maladie auto-inflammatoire associée à NOD2)",
+      "take_home_messages": [
+        "Devant des éruptions urticariennes (83,6 %) ou eczématiformes (11,7 %) récidivantes associées à des signes systémiques épisodiques réfractaires, il faut demander un séquençage de NOD2 incluant impérativement la couverture intronique (variant IVS8+158 / JW1).",
+        "Le retard diagnostique moyen dépasse 9 ans en raison de descriptions dermatologiques initiales non spécifiques dans près de 80 % des cas et d'une histologie souvent spongiotique ou périvasculaire.",
+        "Après les glucocorticoïdes (83,9 % de réponse), les inhibiteurs de l'IL-1 offrent le meilleur taux de réponse (62,4 %), loin devant les anti-TNFα, l'hydroxychloroquine et le méthotrexate."
+      ],
+      "context": "Le syndrome de Yao (YAOS) est une maladie auto-inflammatoire de l'adulte associée à des variants du gène NOD2, caractérisée par des manifestations cutanées chez 86 % à 100 % des patients, souvent révélatrices. En l'absence de définition dermatologique précise, il est fréquemment confondu avec une urticaire chronique, une dermatite atopique ou une dermatose granulomateuse. Cette revue systématique visait à caractériser finement la sémiologie cutanée, l'histopathologie et l'efficacité des traitements chez des patients génétiquement confirmés.",
+      "key_findings": [
+        "Sur 32 études regroupant 470 patients génétiquement confirmés (75,7 % de femmes), l'âge moyen au début des symptômes est de 31,1 ans et au diagnostic de 40,1 ans, soit un délai diagnostique moyen pondéré de 9,18 ans.",
+        "Le variant intronique NOD2 IVS8+158 (JW1) est retrouvé chez 77,4 % des patients génotypés (205/265), souvent en association avec un second variant NOD2.",
+        "Parmi les morphologies cutanées classifiables, les lésions du spectre urticarien dominent (83,6 %), suivies des lésions eczématiformes/dermatitiques (11,7 %) ; l'histologie montre une dermatite spongiotique (32,7 %), périvasculaire (28,8 %) ou granulomateuse (13,5 %).",
+        "Les signes systémiques majeurs associent arthralgies (85,2 %), fièvre (70,1 %), troubles digestifs (70,1 %), syndrome sec (55,1 %) et aphtose buccale (33,0 %) ; les réponses thérapeutiques atteignent 83,9 % sous corticoïdes, 62,4 % sous anti-IL-1 et 48,6 % sous sulfasalazine, contre 32,4 % sous anti-TNFα et 18,2 % sous méthotrexate."
+      ],
+      "clinical_practice": "En consultation d'immunologie clinique ou de dermatologie, la prescription d'un panel NGS pour maladie auto-inflammatoire devant une dermatose urticarienne ou spongiotique chronique avec fièvre, arthralgies, syndrome sec et douleurs abdominales doit vérifier que le laboratoire couvre le variant intronique NOD2 IVS8+158. Sur le plan thérapeutique, les anti-IL-1 et la sulfasalazine constituent les principales options d'épargne cortisonique, tandis que le méthotrexate et l'hydroxychloroquine sont peu efficaces.",
+      "gene_pathway": "NOD2 (variants codants et intronique IVS8+158 / JW1) — Reconnaissance innée intracellulaire et activation de la voie NF-κB / inflammasome",
+      "iuis_dest_id": "37527562-91a0-8020-b8cb-e0e9be97dfcf",
+      "iuis_dest_type": "iuis_row",
+      "iuis_dest_name": "Maladies complexes de l’adulte",
+      "iuis_table_name": "07. Autoinflammatory disorders"
+    },
+    {
+      "title": "Fardeau des séquelles dans les maladies auto-inflammatoires : enseignements de l'indice ADDI dans le registre international Eurofever",
+      "original_title": "Damage burden in autoinflammatory diseases: Insights from the autoinflammatory disease damage index in the international Eurofever registry.",
+      "journal": "Journal of autoimmunity",
+      "impact_factor_est": "IF ~8-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098061/",
+      "doi": "10.1016/j.jaut.2026.103664",
+      "pmcid": "",
+      "section": "Maladies auto-inflammatoires",
+      "disease_or_topic": "Maladies auto-inflammatoires (CAPS, FMF, MKD, DADA2, CNO/CRMO, USAID)",
+      "take_home_messages": [
+        "La prévalence des séquelles irréversibles est maximale dans les CAPS (45 %, dominées par la surdité neurosensorielle), les maladies auto-inflammatoires indifférenciées/USAID (43,2 %) et le DADA2 (42,7 %, dominées par les séquelles neurologiques).",
+        "L'absence de diagnostic moléculaire (USAID, OR 13,4 vs PFAPA) et l'âge plus avancé à l'inclusion sont des déterminants indépendants majeurs du fardeau lésionnel, soulignant l'urgence d'un diagnostic précoce.",
+        "L'indice ADDI actuel sous-estime les atteintes digestives, vasculaires et du système nerveux périphérique et nécessite une révision pour mieux distinguer l'activité inflammatoire des dommages irréversibles."
+      ],
+      "context": "L'évaluation standardisée des dommages organiques cumulés est essentielle au suivi à long terme des syndromes de fièvres récurrentes héréditaires (HRF) et des autres maladies auto-inflammatoires (MAI). L'Autoinflammatory Disease Damage Index (ADDI) a été conçu dans cet objectif mais n'avait pas encore été analysé à très grande échelle sur l'ensemble du spectre des MAI. Cette étude exploite la cohorte internationale du registre Eurofever pour quantifier le fardeau séquellaire, identifier ses facteurs associés et évaluer les performances longitudinales de l'ADDI.",
+      "key_findings": [
+        "Sur 3 575 patients issus de 30 pays (âge médian à l'inclusion de 12 ans), les CAPS présentent le taux de dommages le plus élevé parmi les HRF (45 %, dont 27,5 % de surdité neurosensorielle), devant le déficit en mévalonate kinase (11 % d'atteinte rénale/amylose), tandis que la FMF affiche le taux le plus bas (11,3 %).",
+        "Dans les autres MAI, les dommages sont particulièrement fréquents dans les MAI indifférenciées/USAID (43,2 %) et le DADA2 (42,7 %, dont 22,9 % de séquelles neurologiques), avec une prédominance de séquelles musculosquelettiques dans l'ostéomyélite chronique non bactérienne/CRMO (32,8 %).",
+        "En régression logistique multivariée (AUC 0,76), le diagnostic sous-jacent (OR maximal de 13,4 pour les USAID par rapport au PFAPA), un âge plus élevé à l'inclusion et la nécessité d'un traitement spécifique en cours sont indépendamment associés à la présence de séquelles.",
+        "Bien que les scores ADDI tendent à diminuer au cours du suivi longitudinal, l'outil peine à dissocier réversibilité de l'activité et séquelles définitives et capture insuffisamment les atteintes vasculaires, digestives et neurologiques périphériques."
+      ],
+      "clinical_practice": "Ces données d'envergure incitent à instaurer un dépistage ciblé et précoce des atteintes d'organes selon le génotype (audiométrie systématique dans les CAPS, surveillance rénale et de l'amylose dans le MKD et la FMF, prévention vasculaire/neurologique par anti-TNF dans le DADA2). Chez les patients atteints d'USAID, le risque élevé de séquelles (OR 13,4) justifie une stratégie diagnostique génétique approfondie et un contrôle inflammatoire rapide sans attendre une caractérisation moléculaire complète.",
+      "gene_pathway": "Voies multiples des MAI (NLRP3, MEFV, MVK, ADA2 et formes indifférenciées) — Inflammasomes, IL-1β et signalisation TNF/innée",
+      "iuis_dest_id": "aa81736b-11f0-4036-bd47-d9e5a3fbfa33",
+      "iuis_dest_type": "iuis_row",
+      "iuis_dest_name": "Autoinflammatory diseases",
+      "iuis_table_name": "07. Autoinflammatory disorders"
+    },
+    {
+      "title": "Un nouveau variant MEFV de type PAAND en cis avec une mutation de FMF induit une auto-inflammation néonatale sévère",
+      "original_title": "A novel PAAND-like MEFV variant in cis with an FMF mutation drives severe neonatal autoinflammation.",
+      "journal": "Journal of human immunity",
+      "impact_factor_est": "Revue spécialisée IEI (JHI)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43082292/",
+      "doi": "10.70962/jhi.20260097",
+      "pmcid": "PMC13799329",
+      "section": "Maladies auto-inflammatoires",
+      "disease_or_topic": "Fièvre méditerranéenne familiale (FMF) / PAAND (pyrinopathies MEFV)",
+      "take_home_messages": [
+        "L'association en cis d'un variant FMF classique (p.V726A) et d'un variant de novo de type PAAND (p.G211R) provoque une activation constitutive de l'inflammasome pyrine.",
+        "Cette configuration allélique complexe peut engendrer une maladie auto-inflammatoire néonatale gravissime, réfractaire aux traitements et potentiellement létale.",
+        "Devant une auto-inflammation néonatale sévère, l'analyse du phasage (cis vs trans) des variants MEFV et leur validation fonctionnelle sont indispensables pour l'interprétation génétique."
+      ],
+      "context": "Les mutations du gène MEFV codant la pyrine sont classiquement responsables de la fièvre méditerranéenne familiale (FMF) ou, lorsqu'elles touchent le site de liaison aux protéines 14-3-3, du syndrome PAAND (pyrin-associated autoinflammation with neutrophilic dermatosis). L'impact fonctionnel de la coexistence de deux variants distincts sur le même allèle (en cis) reste encore mal apprécié dans les tableaux néonataux fulminants. Cette étude décrit un cas de maladie auto-inflammatoire néonatale fatale et en caractérise les bases moléculaires et fonctionnelles.",
+      "key_findings": [
+        "L'analyse génétique a mis en évidence la présence en cis de deux variants du gène MEFV : le variant p.V726A classiquement associé à la FMF et un nouveau variant de novo p.G211R de type PAAND.",
+        "Les études fonctionnelles ont démontré que cette combinaison en cis induit une activation constitutive de l'inflammasome pyrine.",
+        "Sur le plan clinique, cette hyperactivation constitutive s'est traduite par un phénotype auto-inflammatoire néonatal exceptionnellement sévère, réfractaire aux thérapeutiques et d'évolution fatale."
+      ],
+      "clinical_practice": "Face à un tableau d'auto-inflammation néonatale sévère évoquant un CAPS néonatal, un DIRA ou une pyrinopathie atypique, le séquençage complet de MEFV (y compris hors exon 10) avec analyse parentale pour déterminer le caractère de novo et le phasage en cis est primordial. L'identification d'un allèle complexe à activation constitutive doit alerter précocement sur un risque de résistance aux traitements conventionnels et orienter rapidement vers des stratégies anti-inflammatoires intensives ou un avis en centre de référence.",
+      "gene_pathway": "MEFV (allèle complexe en cis p.V726A + p.G211R de novo) — Activation constitutive de l'inflammasome pyrine",
+      "iuis_dest_id": "41e27562-91a0-8181-bcff-f20424a4027c",
+      "iuis_dest_type": "iuis_row",
+      "iuis_dest_name": "Familial Mediterranean fever (MEFV)",
+      "iuis_table_name": "07. Autoinflammatory disorders"
+    },
+    {
+      "title": "Un nouveau variant dominant négatif de CARD11 à l'origine d'un syndrome d'atopie et de déficit immunitaire",
+      "original_title": "A Novel Dominant-negative CARD11 Variant Causes Atopy and Immunodeficiency Syndrome.",
+      "journal": "Journal of clinical immunology",
+      "impact_factor_est": "IF ~7.2-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077027/",
+      "doi": "10.1007/s10875-026-02070-6",
+      "pmcid": "PMC13796658",
+      "section": "Déficits immunitaires avec anomalies syndromiques",
+      "disease_or_topic": "Déficit en CARD11 dominant négatif (syndrome CADINS)",
+      "take_home_messages": [
+        "Le nouveau variant hétérozygote faux-sens CARD11 c.65T>C (p.L22S) est responsable d'une triade associant atopie, cytopénies et déficit immunitaire (spectre CADINS).",
+        "Même un effet dominant négatif modéré sur le complexe CBM suffit à altérer la signalisation NF-κB lymphocytaire (diminution de la phosphorylation de p65) et à induire un phénotype clinique significatif.",
+        "La combinaison d'un séquençage d'exome en trio et d'un test fonctionnel en cytométrie en flux (phospho-p65) est clé pour classer les nouveaux variants faux-sens de CARD11."
+      ],
+      "context": "CARD11 est une protéine d'échafaudage multidomaine indispensable à l'activation de la voie NF-κB en aval des récepteurs à l'antigène (TCR/BCR) via le complexe CBM (CARD11-BCL10-MALT1). Alors que les mutations bialléliques perte de fonction causent un déficit immunitaire combiné sévère et les gains de fonction une lymphoprolifération B (BENTA), les variants hétérozygotes dominants négatifs entraînent un syndrome d'atopie sévère avec déficit immunitaire (CADINS). Cette étude caractérise sur le plan clinique, génétique et fonctionnel une famille porteuse d'un variant inédit de CARD11.",
+      "key_findings": [
+        "Le séquençage d'exome en trio a identifié un nouveau variant faux-sens hétérozygote dans CARD11 (c.65T>C, p.L22S) ségrégeant dans une famille présentant un phénotype combinant atopie, déficit immunitaire et cytopénies.",
+        "Dans un test rapporteur NF-κB réalisé sur cellules déficientes en CARD11 transfectées de façon transitoire, le variant p.L22S exerce un effet dominant négatif modéré.",
+        "L'analyse en cytométrie en flux des lymphocytes de patients a confirmé un défaut de signalisation intracellulaire caractérisé par une diminution de la phosphorylation de p65."
+      ],
+      "clinical_practice": "Tout tableau associant atopie sévère, infections récurrentes et manifestations auto-immunes telles que des cytopénies doit faire évoquer un trouble atopique primaire monogénique, en particulier un déficit dominant négatif en CARD11. L'intégration de tests fonctionnels ciblés (mesure de la phosphorylation de p65 par phospho-flow après stimulation lymphocytaire) est déterminante pour confirmer la pathogénicité des variants faux-sens de signification incertaine dans CARD11.",
+      "gene_pathway": "CARD11 (variant hétérozygote dominant négatif c.65T>C, p.L22S) — Complexe CBM et signalisation NF-κB (phosphorylation de p65)",
+      "iuis_dest_id": "41e27562-91a0-815d-9958-e3ac048073de",
+      "iuis_dest_type": "iuis_row",
+      "iuis_dest_name": "CARD11 DN LOF",
+      "iuis_table_name": "02. CID with syndromic features"
+    },
+    {
+      "title": "Trois décennies de devenir des erreurs innées de l'immunité pédiatriques en pays à revenu intermédiaire : survie par classe IUIS et impact de la greffe de CSH",
+      "original_title": "Three Decades of Outcomes in Pediatric Inborn Errors of Immunity in a Middle-Income Setting: Survival by IUIS Class and the Role of HSCT.",
+      "journal": "Journal of clinical immunology",
+      "impact_factor_est": "IF ~7.2-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43069318/",
+      "doi": "10.1007/s10875-026-02072-4",
+      "pmcid": "PMC13789768",
+      "section": "Déficits immunitaires combinés",
+      "disease_or_topic": "Erreurs innées de l'immunité pédiatriques — Survie par classe IUIS et allogreffe de CSH",
+      "take_home_messages": [
+        "La mortalité globale des IEI pédiatriques reste élevée en pays à revenu intermédiaire (31,7 %), dominée par les causes infectieuses, avec un pronostic très défavorable pour les déficits immunitaires combinés (DIC).",
+        "L'allogreffe de cellules souches hématopoïétiques réduit drastiquement la mortalité par rapport à la prise en charge non greffée, tant avec un donneur géno-identique (aHR 0,01) qu'en greffe haplo-identique (aHR 0,10).",
+        "L'extension du diagnostic moléculaire (actuellement 46,3 % de confirmation génétique) et l'accès rapide à la greffe haplo-identique représentent des leviers majeurs d'amélioration de la survie."
+      ],
+      "context": "Si la classification IUIS structure le diagnostic des erreurs innées de l'immunité (IEI), les données longitudinales de survie à très long terme en pays à revenu intermédiaire restent rares. Cette étude rétrospective portant sur 31 années de suivi (1991–2022) dans un centre tertiaire thaïlandais évalue la répartition selon la classification IUIS 2022, les facteurs pronostiques de mortalité et l'impact indépendant de l'allogreffe de cellules souches hématopoïétiques (HSCT).",
+      "key_findings": [
+        "Sur 123 enfants suivis, les déficits à prédominance humorale représentaient la catégorie la plus fréquente (40,7 %), tandis que le déficit immunitaire combiné sévère (SCID) constituait le diagnostic individuel le plus courant, avec une confirmation génétique obtenue chez 46,3 % des patients.",
+        "La mortalité globale atteignait 31,7 %, principalement d'origine infectieuse, avec une survie fortement stratifiée selon la classe IUIS : pronostic le plus sévère dans les déficits immunitaires combinés et le plus favorable dans les déficits humoraux.",
+        "En analyse multivariée de Cox, le sexe masculin et l'appartenance à la catégorie des déficits immunitaires combinés étaient indépendamment associés à une surmortalité.",
+        "Parmi les patients éligibles, l'allogreffe de CSH (réalisée chez 15,4 % de la cohorte) améliorait spectaculairement la survie, avec un hazard ratio ajusté de 0,10 (IC 95 % : 0,03–0,33) pour la greffe haplo-identique et de 0,01 (IC 95 % : 0,001–0,10) pour la greffe à partir d'un donneur apparenté compatible."
+      ],
+      "clinical_practice": "Ces résultats confirment l'impact vital de l'orientation précoce vers un centre d'allogreffe pour tout enfant atteint de DIC/SCID ou d'IEI sévère éligible, avant la survenue de complications infectieuses graves. En l'absence de donneur HLA-identique intrafamilial ou de fichier, la greffe haplo-identique offre un bénéfice majeur et validé de survie, y compris dans des contextes à ressources contraintes.",
+      "gene_pathway": "Transversal (ensemble des catégories IUIS 2022, prépondérance pronostique des déficits immunitaires combinés / SCID)",
+      "iuis_dest_id": "41e27562-91a0-81b6-8d36-c7951ab18688",
+      "iuis_dest_type": "thematic_folder",
+      "iuis_dest_name": "Thérapeutiques — Greffe de CSH (GMO / HSCT) & Greffe",
+      "iuis_table_name": ""
+    }
+  ],
+  "weekly_overview": "## 🔬 Tendances majeures de la semaine en Immunologie Clinique\n\nCette semaine est marquée par des avancées majeures en **auto-inflammation** et en **physiopathologie cellulaire des phénocopies**, complétées par des données cliniques structurantes en génétique des déficits immunitaires et en greffe de cellules souches hématopoïétiques :\n\n1. **Percée mécanistique et thérapeutique dans le syndrome VEXAS (*Nature Cell Biology*)** : L'identification d'une convergence entre défaillance de l'ERAD (accumulation de STING) et dysfonction mitochondriale (fuite d'ADNmt activant cGAS) éclaire enfin la physiopathologie autonome des cellules myéloïdes mutées *UBA1* et valide la voie **cGAS-STING** comme cible thérapeutique directe.\n2. **Maturation nosologique et épidémiologique des maladies auto-inflammatoires (*JAMA Dermatology*, *Journal of Autoimmunity*, *Journal of Human Immunity*)** :\n   - Le **syndrome de Yao** (*NOD2*) dispose désormais d'une cartographie dermatologique et thérapeutique de référence (470 patients), rappelant l'impératif de tester le variant intronique *IVS8+158* et la supériorité des **anti-IL-1** sur les DMARDs conventionnels.\n   - Le registre international **Eurofever** (3 575 patients) quantifie le fardeau séquellaire (ADDI), mettant en exergue la gravité des **CAPS**, du **DADA2** et des **USAID** (OR 13,4), et appelant à une refonte de l'indice de dommages.\n   - La description d'un allèle complexe *MEFV* en *cis* (p.V726A + p.G211R *de novo*) démontre que des interactions intra-alléliques peuvent transformer le spectre de la pyrine en une auto-inflammation néonatale létale.\n3. **Génétique fonctionnelle et devenir à long terme des IEI pédiatriques (*Journal of Clinical Immunology*)** :\n   - Un nouveau variant dominant négatif de **CARD11** (p.L22S) illustre l'importance du phospho-flow (p65) pour caractériser les troubles atopiques primaires.\n   - Une cohorte de 30 ans confirme l'impact spectaculaire de l'**allogreffe de CSH**, y compris **haplo-identique** (aHR 0,10), sur la survie des IEI pédiatriques sévères en contexte à ressources intermédiaires.",
+  "audio_script": "Bonjour à toutes et à tous, bienvenue dans votre revue hebdomadaire d'immunologie clinique, dédiée aux erreurs innées de l'immunité et aux maladies auto-inflammatoires. Cette semaine, nous avons sélectionné six publications majeures parues dans Nature Cell Biology, JAMA Dermatology, Journal of Autoimmunity, Journal of Human Immunity et Journal of Clinical Immunology. Au programme : une découverte physiopathologique décisive dans le syndrome VEXAS, trois études structurantes en auto-inflammation autour de NOD2, du registre Eurofever et de MEFV, puis deux travaux marquants en immunologie pédiatrique sur CARD11 et l'allogreffe de cellules souches hématopoïétiques.\n\nCommençons immédiatement par l'article phare de la semaine, publié dans Nature Cell Biology, qui lève le voile sur le mécanisme intime de l'inflammation cellulaire autonome dans le syndrome VEXAS. L'enjeu physiopathologique était majeur : on sait que le VEXAS résulte de mutations somatiques hypomorphes d'UBA1 réduisant l'activité cytoplasmique de l'enzyme initiatrice E1 de l'ubiquitination, mais le lien direct entre ce défaut biochimique et l'orage cytokinique myéloïde restait mal compris. Grâce à une approche multi-omique et biochimique sur modèles expérimentaux et cellules primaires de patients, les auteurs démontrent une double défaillance convergente. D'une part, la perte d'activité cytoplasmique d'UBA1 provoque un sous-chargement préférentiel des enzymes E2 de la voie ERAD, la dégradation associée au réticulum endoplasmique. Cela explique non seulement les vacuoles dérivées du réticulum endoplasmique et l'activation de l'UPR, mais conduit surtout à l'accumulation intracellulaire de STING, qui est un substrat physiologique de l'ERAD. D'autre part, le déficit en UBA1 altère l'homéostasie mitochondriale, entraînant une fuite cytosolique d'ADN mitochondrial qui active le senseur cGAS, déclenchant alors une signalisation STING explosive et la sécrétion multi-cytokinique. Point crucial : l'inhibition de STING ou la réversion de la fuite d'ADN mitochondrial éteint l'inflammation dans les cellules myéloïdes des patients. Les Take-Home Messages sont limpides : le VEXAS est désormais mécanistiquement relié à un axe ERAD-mitochondrie-cGAS-STING, et la voie cGAS-STING s'impose comme une vulnérabilité thérapeutique directement ciblable pour les futurs essais cliniques, au-delà des JAK inhibiteurs et de l'azacitidine.\n\nPoursuivons dans le champ de l'auto-inflammation de l'adulte avec une revue systématique de référence parue dans JAMA Dermatology consacrée au spectre cutané du syndrome de Yao, lié aux variants de NOD2. L'enjeu clinique est ici la réduction d'une errance diagnostique considérable, puisque l'atteinte cutanée inaugure souvent la maladie mais mime volontiers une urticaire chronique ou un eczéma. En agrégeant 32 études et 470 patients génétiquement confirmés, les auteurs chiffrent un délai diagnostique moyen pondéré de plus de neuf ans, chez une population à 76 % féminine. Sur le plan sémiologique, lorsqu'elles sont caractérisées, les lésions appartiennent au spectre urticarien dans près de 84 % des cas et eczématiforme dans 12 % des cas, avec une histologie volontiers spongiotique ou périvasculaire plutôt que granulomateuse. Sur le plan moléculaire, le variant intronique IVS8+158, dit JW1, est présent chez plus de 77 % des patients génotypés, fréquemment associé à un second variant de NOD2. Sur le plan thérapeutique, après les corticoïdes efficaces chez 84 % des patients, les inhibiteurs de l'IL-1 obtiennent 62 % de réponse et la sulfasalazine près de 49 %, loin devant les anti-TNF alpha, l'hydroxychloroquine et le méthotrexate. Take-Home Message pour notre pratique : devant une éruption urticarienne ou spongiotique récidivante couplée à des arthralgies, une fièvre, des signes digestifs ou un syndrome sec, prescrivez un séquençage de NOD2 en vous assurant que le laboratoire couvre le variant intronique IVS8+158, et privilégiez les anti-IL-1 en épargne cortisonique.\n\nTroisième publication majeure, dans Journal of Autoimmunity : l'analyse du fardeau séquellaire dans le registre international Eurofever à l'aide de l'Autoinflammatory Disease Damage Index, ou ADDI. L'enjeu est d'évaluer le poids réel des séquelles organiques sur plus de 3 575 patients issus de 30 pays, avec un âge médian de 12 ans à l'inclusion. Les résultats montrent une hétérogénéité frappante : parmi les fièvres récurrentes héréditaires, les cryopyrinopathies arrivent en tête avec 45 % de patients porteurs de dommages, dominés par la surdité neurosensorielle à 27,5 %, suivies par le déficit en mévalonate kinase avec 11 % d'atteinte rénale ou d'amylose, alors que la fièvre méditerranéenne familiale affiche le taux le plus bas à 11,3 %. Dans les autres maladies auto-inflammatoires, la prévalence des séquelles est alarmante dans les formes indifférenciées, les USAID, à 43,2 %, et dans le déficit en ADA2 à 42,7 %, marqué par 23 % de séquelles neurologiques, tandis que l'ostéomyélite chronique non bactérienne génère un tiers de dommages musculosquelettiques. En analyse multivariée, les USAID exposent au risque le plus élevé avec un odds ratio de 13,4 par rapport au PFAPA. Les auteurs soulignent toutefois les limites de l'ADDI actuel, qui sous-capture les atteintes vasculaires, digestives et neurologiques périphériques. Take-Home Message : ne sous-estimons jamais les maladies auto-inflammatoires indifférenciées, qui cumulent autant de séquelles que les CAPS ou le DADA2, et systématisons le dépistage organique ciblé dès le diagnostic.\n\nRestons dans les pyrinopathies avec un article original publié dans Journal of Human Immunity rapportant un tableau d'auto-inflammation néonatale fatale associé à un allèle complexe de MEFV. L'enjeu est génétique et mécanistique : les auteurs décrivent la coexistence en cis, sur le même allèle, d'un variant FMF connu, p.V726A, et d'un variant de novo de type PAAND, p.G211R. Les explorations fonctionnelles démontrent que cette combinaison en cis induit une activation constitutive de l'inflammasome pyrine, aboutissant à un phénotype néonatal d'une sévérité exceptionnelle et réfractaire aux traitements. Take-Home Message : devant une auto-inflammation néonatale grave, l'interprétation de MEFV ne doit pas s'arrêter à l'exon 10 ; le phasage parental cis versus trans et la validation fonctionnelle sont indispensables pour identifier ces allèles complexes hyperactifs.\n\nPassons aux erreurs innées de l'immunité avec deux études issues du Journal of Clinical Immunology. La première décrit une nouvelle famille porteuse d'un variant faux-sens hétérozygote inédit de CARD11, p.L22S, identifié par exome en trio. L'enjeu est de reconnaître les troubles atopiques primaires monogéniques derrière une triade associant atopie, déficit immunitaire et cytopénies. Les auteurs démontrent que ce variant exerce un effet dominant négatif modéré sur l'activation de la voie NF-kappa B dans un système rapporteur et réduit la phosphorylation de p65 en cytométrie en flux sur les lymphocytes des patients. Take-Home Message : devant une atopie sévère associée à des infections et des cytopénies auto-immunes, pensez au spectre CADINS et appuyez-vous sur le phospho-flow p65 pour valider fonctionnellement les variants faux-sens de CARD11.\n\nEnfin, le dernier article du Journal of Clinical Immunology retrace trente ans d'expérience de prise en charge des IEI pédiatriques en Thaïlande, sur 123 enfants classés selon l'IUIS 2022. L'enjeu est d'évaluer la survie réelle en pays à revenu intermédiaire et l'impact de l'allogreffe. Alors que les déficits humoraux représentent 41 % de la cohorte et le SCID le diagnostic individuel le plus fréquent, la mortalité globale atteint près de 32 %, principalement par infection, avec le pronostic le plus sombre dans les déficits immunitaires combinés. L'analyse de Cox multivariée est sans appel : par rapport à une prise en charge sans greffe, l'allogreffe géno-identique réduit le risque de décès avec un hazard ratio ajusté de 0,01, et l'allogreffe haplo-identique atteint un hazard ratio ajusté de 0,10. Take-Home Message : l'identification précoce des déficits combinés et l'accès rapide à l'allogreffe, y compris haplo-identique en l'absence de donneur compatible, transforment radicalement le pronostic vital.\n\nVoilà pour l'essentiel de la littérature de cette semaine. Merci de votre écoute, excellente pratique clinique et à la semaine prochaine."
+}

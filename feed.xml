@@ -11,6 +11,30 @@
       <itunes:category text="Medicine" />
     </itunes:category>
     <item>
+      <title>Immunologie Hebdo - Semaine 48 (30/11/2026)</title>
+      <description>## 🔬 Tendances majeures de la semaine en Immunologie Clinique
+
+Cette semaine est marquée par des avancées majeures en **auto-inflammation** et en **physiopathologie cellulaire des phénocopies**, complétées par des données cliniques structurantes en génétique des déficits immunitaires et en greffe de cellules souches hématopoïétiques :
+
+1. **Percée mécanistique et thérapeutique dans le syndrome VEXAS (*Nature Cell Biology*)** : L'identification d'une convergence entre défaillance de l'ERAD (accumulation de STING) et dysfonction mitochondriale (fuite d'ADNmt activant cGAS) éclaire enfin la physiopathologie autonome des cellules myéloïdes mutées *UBA1* et valide la voie **cGAS-STING** comme cible thérapeutique directe.
+2. **Maturation nosologique et épidémiologique des maladies auto-inflammatoires (*JAMA Dermatology*, *Journal of Autoimmunity*, *Journal of Human Immunity*)** :
+   - Le **syndrome de Yao** (*NOD2*) dispose désormais d'une cartographie dermatologique et thérapeutique de référence (470 patients), rappelant l'impératif de tester le variant intronique *IVS8+158* et la supériorité des **anti-IL-1** sur les DMARDs conventionnels.
+   - Le registre international **Eurofever** (3 575 patients) quantifie le fardeau séquellaire (ADDI), mettant en exergue la gravité des **CAPS**, du **DADA2** et des **USAID** (OR 13,4), et appelant à une refonte de l'indice de dommages.
+   - La description d'un allèle complexe *MEFV* en *cis* (p.V726A + p.G211R *de novo*) démontre que des interactions intra-alléliques peuvent transformer le spectre de la pyrine en une auto-inflammation néonatale létale.
+3. **Génétique fonctionnelle et devenir à long terme des IEI pédiatriques (*Journal of Clinical Immunology*)** :
+   - Un nouveau variant dominant négatif de **CARD11** (p.L22S) illustre l'importance du phospho-flow (p65) pour caractériser les troubles atopiques primaires.
+   - Une cohorte de 30 ans confirme l'impact spectaculaire de l'**allogreffe de CSH**, y compris **haplo-identique** (aHR 0,10), sur la survie des IEI pédiatriques sévères en contexte à ressources intermédiaires.</description>
+      <pubDate>Mon, 30 Nov 2026 07:21:22 +0000</pubDate>
+      <guid>https://f-bm.github.io/immunology-curator/archives/episode_2026-W48.mp3</guid>
+      <enclosure url="https://f-bm.github.io/immunology-curator/archives/episode_2026-W48.mp3" length="2711232" type="audio/mpeg" />
+      <itunes:title>Immunologie Hebdo - Semaine 48 (30/11/2026)</itunes:title>
+      <itunes:summary>## 🔬 Tendances majeures de la semaine en Immunologie Clinique
+
+Cette semaine est marquée par des avancées majeures en **auto-inflammation** et en **physiopathologie cellulaire des phénocopies**, complétées par des données cliniques structurantes en génétique des déficits immunitaires et en greffe de cellules souches hématopoïétiques :
+
+1. **Percée mécanistique et thérapeutique dans le syndrome VEX</itunes:summary>
+    </item>
+    <item>
       <title>Immunologie Hebdo - Semaine 47 (23/11/2026)</title>
       <description>La semaine a été marquée par une avancée majeure dans la thérapeutique de précision pour les erreurs innées de l'immunité (IEI). L'édition de base du gène PIK3CD dans les CSH propose un futur sans transplantation pour le syndrome APDS. En parallèle, la recherche fondamentale sur le déficit en GATA2 met en lumière des mécanismes métaboliques mitochondriaux liant l'immunodéficience à la prédisposition maligne. La gestion des maladies autoinflammatoires continue d'évoluer avec de nouveaux usages d'inhibiteurs de JAK dans les syndromes orphelins.</description>
       <pubDate>Mon, 23 Nov 2026 07:16:55 +0000</pubDate>
