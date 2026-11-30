@@ -1,19 +1,19 @@
 """
-Module d'intégration Notion unifié (Veille Immunologie + Bibliothèque IUIS 2024).
+Module d'intégration Notion unifié (Tableau de bord Veille Immunologie + Bibliothèque IUIS 2024).
 
-Pour chaque article sélectionné lors de la veille hebdomadaire :
-  1. Crée une fiche structurée identique au format « Inbox Immunologie » :
-     - Callout gris métadonnées (date, revue, IF, lien PubMed)
-     - Callout bleu 🎯 Take-Home Messages (3 points clés actionnables)
-     - 🧬 Contexte & Objectif
-     - 🔬 Principales conclusions & Résultats clés
-     - 💊 Implications en Pratique Clinique
-     - 📎 PDF natif (si Open Access PMC disponible) ou 🔗 Lien direct PubMed/DOI
-  2. Publie cette fiche à DEUX endroits :
-     - Dans le dossier « Veille immunologie » (Section IUIS > Pathologie > 📄 Article)
-     - Dans la bibliothèque « 🧬 Maladies IUIS 2024 » (fiche maladie exacte) ou le dossier thématique adapté
-  3. Met automatiquement à jour le Statut de la maladie IUIS à « 📝 Notes disponibles »
-     et rafraîchit l'index cliquable de la section IUIS (01 à 10) correspondante.
+Architecture sur la page « Veille immunologie » (NOTION_ROOT_PAGE_ID) :
+  1. En-tête dynamique « 🆕 Cette semaine » (remplacé chaque lundi en haut de page) :
+     - Synthèse globale de la semaine + lien direct vers l'épisode Podcast MP3 & Flux RSS
+     - Liste cliquable (@mention) des nouveaux articles de la semaine (ouverture en 1 clic)
+  2. Base de données inline « 📰 Journal des Veilles Immunologie » :
+     - Chaque ligne EST la fiche complète de l'article (format Inbox Immunologie :
+       Take-Home Messages, Contexte, Principales conclusions, Implications cliniques, PDF/PubMed)
+     - Colonnes : Article, Statut (🔴 À lire / ⭐ À approfondir / ✅ Lu), Semaine, Date,
+       Section IUIS, Pathologie, Revue (IF), Take-Home Message, PubMed, Fiche IUIS
+  3. Double indexation dans la bibliothèque « 🧬 Maladies IUIS 2024 » (ou dossiers thématiques) :
+     - Crée la fiche complète dans la maladie IUIS correspondante
+     - Passe automatiquement le Statut IUIS à « 📝 Notes disponibles »
+     - Rafraîchit l'index cliquable de la section IUIS (01 à 10) correspondante
 """
 
 from collections import defaultdict
@@ -40,6 +40,17 @@ def load_iuis_config() -> Dict:
         with open(CONFIG_PATH, "r", encoding="utf-8") as f:
             return json.load(f)
     return {}
+
+
+def save_iuis_config(cfg: Dict):
+    os.makedirs(os.path.dirname(CONFIG_PATH), exist_ok=True)
+    with open(CONFIG_PATH, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2, ensure_ascii=False)
+
+
+def notion_page_url(page_id: str) -> str:
+    clean = (page_id or "").replace("-", "")
+    return f"https://www.notion.so/{clean}" if clean else ""
 
 
 def call_with_retry(fn, *args, max_retries: int = 5, **kwargs):
@@ -119,11 +130,11 @@ def upload_pdf_bytes(client: Client, clean_name: str, pdf_bytes: bytes) -> str:
         return fu_id
 
 
-def build_article_blocks(article: Dict, fu_id: Optional[str] = None) -> List[Dict]:
+def build_article_blocks(article: Dict, fu_id: Optional[str] = None, date_str: Optional[str] = None) -> List[Dict]:
     """
     Construit les blocs Notion au format exact de l'automatisation Inbox Immunologie.
     """
-    date_str = datetime.now().strftime("%d/%m/%Y")
+    date_label = date_str or datetime.now().strftime("%d/%m/%Y")
     journal = article.get("journal", "Revue scientifique")
     if_est = article.get("impact_factor_est", "")
     url = article.get("url", "")
@@ -142,7 +153,7 @@ def build_article_blocks(article: Dict, fu_id: Optional[str] = None) -> List[Dic
 
     journal_str = f"{journal} ({if_est})" if if_est else journal
     header_rt = [
-        {"type": "text", "text": {"content": f"Veille hebdomadaire du {date_str} — Revue : "}, "annotations": {"bold": True}},
+        {"type": "text", "text": {"content": f"Veille hebdomadaire du {date_label} — Revue : "}, "annotations": {"bold": True}},
         {"type": "text", "text": {"content": journal_str}},
     ]
     if url and url.startswith("http"):
@@ -293,6 +304,296 @@ class NotionImmunoManager:
         else:
             self.client = Client(auth=self.token)
 
+    def ensure_watch_database(self) -> Tuple[str, str]:
+        """
+        Vérifie ou crée la base de données inline '📰 Journal des Veilles Immunologie'
+        sur la page racine 'Veille immunologie'. Retourne (db_id, ds_id).
+        """
+        if not self.client:
+            return "", ""
+
+        db_id = self.cfg.get("watch_db_id", "")
+        ds_id = self.cfg.get("watch_ds_id", "")
+        if db_id and ds_id:
+            try:
+                call_with_retry(self.client.databases.retrieve, database_id=db_id)
+                return db_id, ds_id
+            except Exception:
+                pass
+
+        print("✨ Création de la base inline '📰 Journal des Veilles Immunologie'...")
+        db = call_with_retry(
+            self.client.databases.create,
+            parent={"type": "page_id", "page_id": self.root_page_id},
+            is_inline=True,
+            icon={"type": "emoji", "emoji": "📰"},
+            title=[{"type": "text", "text": {"content": "Journal des Veilles Immunologie"}}],
+            initial_data_source={
+                "properties": {
+                    "Article": {"title": {}},
+                    "Statut": {
+                        "select": {
+                            "options": [
+                                {"name": "🔴 À lire", "color": "red"},
+                                {"name": "⭐ À approfondir", "color": "yellow"},
+                                {"name": "✅ Lu", "color": "green"},
+                            ]
+                        }
+                    },
+                    "Semaine": {"select": {}},
+                    "Date": {"date": {}},
+                    "Section IUIS": {"select": {}},
+                    "Pathologie": {"rich_text": {}},
+                    "Revue (IF)": {"rich_text": {}},
+                    "Take-Home Message": {"rich_text": {}},
+                    "PubMed": {"url": {}},
+                    "Fiche IUIS": {"url": {}},
+                }
+            },
+        )
+        db_id = db["id"]
+        data_sources = db.get("data_sources") or []
+        ds_id = data_sources[0]["id"] if data_sources else db_id
+
+        self.cfg["watch_db_id"] = db_id
+        self.cfg["watch_ds_id"] = ds_id
+        save_iuis_config(self.cfg)
+        print(f"✅ Base créée : db_id={db_id}, ds_id={ds_id}")
+        return db_id, ds_id
+
+    def query_watch_db_existing(self, ds_id: str) -> Tuple[Dict[str, str], Dict[str, str]]:
+        """
+        Retourne deux dictionnaires pour la déduplication :
+          - by_url[pubmed_url] = page_id
+          - by_title[title_lower] = page_id
+        """
+        by_url: Dict[str, str] = {}
+        by_title: Dict[str, str] = {}
+        if not self.client or not ds_id:
+            return by_url, by_title
+
+        cursor = None
+        while True:
+            params = {"data_source_id": ds_id, "page_size": 100}
+            if cursor:
+                params["start_cursor"] = cursor
+            res = call_with_retry(self.client.data_sources.query, **params)
+            for r in res.get("results", []):
+                pid = r["id"]
+                props = r.get("properties", {})
+                title = "".join(t.get("plain_text", "") for t in props.get("Article", {}).get("title", [])).strip().lower()
+                url = (props.get("PubMed", {}).get("url") or "").strip()
+                if url:
+                    by_url[url] = pid
+                if title:
+                    by_title[title] = pid
+            if not res.get("has_more"):
+                break
+            cursor = res.get("next_cursor")
+        return by_url, by_title
+
+    def add_article_to_watch_db(
+        self,
+        db_id: str,
+        article: Dict,
+        week_str: str,
+        iso_date: str,
+        iuis_dest_id: Optional[str],
+        existing_by_url: Dict[str, str],
+        existing_by_title: Dict[str, str],
+        pdf_bytes: Optional[bytes] = None,
+    ) -> str:
+        """
+        Crée une ligne dans '📰 Journal des Veilles Immunologie' contenant directement
+        la fiche complète de l'article (format Inbox Immunologie). Retourne son page_id.
+        """
+        display_title = (article.get("title") or article.get("original_title") or "Article sans titre").strip()
+        url = (article.get("url") or "").strip()
+
+        # Anti-doublon
+        if url and url in existing_by_url:
+            print(f"   ⏭️ Déjà dans le Journal des Veilles (URL) : '{display_title[:60]}'")
+            return existing_by_url[url]
+        if display_title.lower() in existing_by_title:
+            print(f"   ⏭️ Déjà dans le Journal des Veilles (Titre) : '{display_title[:60]}'")
+            return existing_by_title[display_title.lower()]
+
+        journal = article.get("journal", "Revue scientifique")
+        if_est = article.get("impact_factor_est", "")
+        revue_str = f"{journal} ({if_est})" if if_est else journal
+        section = article.get("section", "Autres erreurs innées de l'immunité")
+        pathologie = article.get("disease_or_topic", "")
+        take_homes = article.get("take_home_messages") or []
+        first_thm = take_homes[0] if take_homes else (article.get("take_home_message") or "")
+
+        fu_id = None
+        if pdf_bytes:
+            try:
+                fu_id = upload_pdf_bytes(self.client, display_title, pdf_bytes)
+            except Exception as e:
+                print(f"   ⚠️ Upload PDF échoué pour le Journal ({e}), bascule vers lien PubMed.")
+
+        try:
+            date_label = datetime.fromisoformat(iso_date).strftime("%d/%m/%Y")
+            date_only = iso_date[:10]
+        except Exception:
+            date_label = datetime.now().strftime("%d/%m/%Y")
+            date_only = datetime.now().strftime("%Y-%m-%d")
+
+        blocks = build_article_blocks(article, fu_id=fu_id, date_str=date_label)
+
+        props = {
+            "Article": {"title": [{"type": "text", "text": {"content": display_title[:2000]}}]},
+            "Statut": {"select": {"name": "🔴 À lire"}},
+            "Semaine": {"select": {"name": week_str}},
+            "Date": {"date": {"start": date_only}},
+            "Section IUIS": {"select": {"name": section[:100]}},
+            "Pathologie": {"rich_text": [{"type": "text", "text": {"content": pathologie[:1900]}}]},
+            "Revue (IF)": {"rich_text": [{"type": "text", "text": {"content": revue_str[:1900]}}]},
+            "Take-Home Message": {"rich_text": [{"type": "text", "text": {"content": first_thm[:1900]}}]},
+        }
+        if url and url.startswith("http"):
+            props["PubMed"] = {"url": url}
+        if iuis_dest_id:
+            props["Fiche IUIS"] = {"url": notion_page_url(iuis_dest_id)}
+
+        page = call_with_retry(
+            self.client.pages.create,
+            parent={"database_id": db_id},
+            icon={"type": "emoji", "emoji": "📄"},
+            properties=props,
+            children=blocks,
+        )
+        pid = page["id"]
+        if url:
+            existing_by_url[url] = pid
+        existing_by_title[display_title.lower()] = pid
+        return pid
+
+    def update_weekly_spotlight(
+        self,
+        week_str: str,
+        weekly_overview: str,
+        audio_url: str,
+        entries: List[Dict],
+        date_label: Optional[str] = None,
+    ):
+        """
+        Met à jour l'encadré '🆕 Cette semaine' tout en haut de 'Veille immunologie'
+        sans jamais toucher à la base de données inline ni aux sous-pages (ex: Archives).
+        """
+        if not self.client or not self.root_page_id:
+            return
+
+        # 1. Supprimer uniquement les anciens blocs d'en-tête (jamais child_page / child_database)
+        cursor = None
+        old_header_blocks = []
+        while True:
+            params = {"block_id": self.root_page_id, "page_size": 100}
+            if cursor:
+                params["start_cursor"] = cursor
+            res = call_with_retry(self.client.blocks.children.list, **params)
+            for b in res.get("results", []):
+                if b.get("type") not in ("child_page", "child_database"):
+                    old_header_blocks.append(b["id"])
+            if not res.get("has_more"):
+                break
+            cursor = res.get("next_cursor")
+
+        for bid in old_header_blocks:
+            call_with_retry(self.client.blocks.delete, block_id=bid)
+            time.sleep(0.12)
+
+        # 2. Construire le nouvel encadré '🆕 Cette semaine'
+        date_str = date_label or datetime.now().strftime("%d/%m/%Y")
+        base_url = os.getenv("PODCAST_BASE_URL", "https://f-bm.github.io/immunology-curator").rstrip("/")
+        rss_url = f"{base_url}/feed.xml"
+
+        overview_clean = re.sub(r"^#+\s*", "", (weekly_overview or "").strip(), flags=re.MULTILINE)
+        callout_rt = [
+            {
+                "type": "text",
+                "text": {"content": f"🆕 Cette semaine — {week_str} ({date_str})\n"},
+                "annotations": {"bold": True},
+            },
+            {
+                "type": "text",
+                "text": {"content": f"{overview_clean[:1400]}\n\n"},
+            },
+        ]
+        if audio_url and audio_url.startswith("http"):
+            callout_rt.append({
+                "type": "text",
+                "text": {"content": "🎧 Écouter l'épisode Podcast MP3 ↗", "link": {"url": audio_url}},
+                "annotations": {"bold": True},
+            })
+            callout_rt.append({"type": "text", "text": {"content": "   |   "}})
+        callout_rt.append({
+            "type": "text",
+            "text": {"content": "📡 Flux RSS Podcast ↗", "link": {"url": rss_url}},
+            "annotations": {"bold": True},
+        })
+
+        spotlight_blocks: List[Dict] = [
+            {
+                "object": "block",
+                "type": "callout",
+                "callout": {
+                    "icon": {"type": "emoji", "emoji": "🆕"},
+                    "color": "blue_background",
+                    "rich_text": callout_rt,
+                },
+            },
+            {
+                "object": "block",
+                "type": "heading_3",
+                "heading_3": {
+                    "rich_text": [
+                        {"type": "text", "text": {"content": f"📌 Nouveaux articles de la semaine ({len(entries)})"}}
+                    ]
+                },
+            },
+        ]
+
+        for entry in entries:
+            art = entry["article"]
+            page_id = entry["watch_page_id"]
+            journal = art.get("journal", "")
+            if_est = art.get("impact_factor_est", "")
+            revue = f"{journal} ({if_est})" if if_est else journal
+            thms = art.get("take_home_messages") or []
+            first_thm = thms[0] if thms else (art.get("take_home_message") or "")
+
+            rt = [
+                {"type": "mention", "mention": {"type": "page", "page": {"id": page_id}}},
+                {
+                    "type": "text",
+                    "text": {"content": f"  —  {revue}"},
+                    "annotations": {"bold": True, "color": "gray"},
+                },
+            ]
+            if first_thm:
+                rt.append({
+                    "type": "text",
+                    "text": {"content": f"\n🎯 {first_thm[:350]}"},
+                })
+            spotlight_blocks.append({
+                "object": "block",
+                "type": "bulleted_list_item",
+                "bulleted_list_item": {"rich_text": rt},
+            })
+
+        spotlight_blocks.append({"object": "block", "type": "divider", "divider": {}})
+
+        # 3. Insérer tout en haut de la page (avant la base de données inline)
+        call_with_retry(
+            self.client.blocks.children.append,
+            block_id=self.root_page_id,
+            children=spotlight_blocks,
+            position={"type": "start"},
+        )
+        print(f"✨ Encadré '🆕 Cette semaine' mis à jour en haut de 'Veille immunologie' ({week_str}, {len(entries)} articles).")
+
     def query_live_iuis_rows(self) -> List[Dict]:
         """Interroge en direct la base Notion '🧬 Maladies IUIS 2024' (617 entrées)."""
         if not self.client or not self.cfg.get("iuis_ds_id"):
@@ -337,7 +638,7 @@ class NotionImmunoManager:
         if not self.client or not parent_id:
             return None
         target = title.strip().lower()
-        target_no_emoji = target.lstrip("📄📂 ").strip()
+        target_no_emoji = target.lstrip("📄📂📦 ").strip()
         cursor = None
         while True:
             params = {"block_id": parent_id, "page_size": 100}
@@ -347,7 +648,7 @@ class NotionImmunoManager:
             for block in response.get("results", []):
                 if block.get("type") == "child_page":
                     pt = block.get("child_page", {}).get("title", "").strip().lower()
-                    pt_no_emoji = pt.lstrip("📄📂 ").strip()
+                    pt_no_emoji = pt.lstrip("📄📂📦 ").strip()
                     if pt == target or pt_no_emoji == target_no_emoji:
                         return block["id"]
             if not response.get("has_more"):
@@ -371,7 +672,9 @@ class NotionImmunoManager:
         )
         return new_page["id"]
 
-    def create_article_page(self, parent_id: str, article: Dict, pdf_bytes: Optional[bytes] = None) -> Optional[str]:
+    def create_article_page(
+        self, parent_id: str, article: Dict, pdf_bytes: Optional[bytes] = None, date_str: Optional[str] = None
+    ) -> Optional[str]:
         """
         Crée la sous-page dédiée '📄 <Titre>' avec le format exact Inbox Immunologie.
         Évite les doublons si l'article est déjà présent sous ce parent.
@@ -393,7 +696,7 @@ class NotionImmunoManager:
             except Exception as e:
                 print(f"   ⚠️ Upload PDF échoué ({e}), bascule vers lien PubMed.")
 
-        blocks = build_article_blocks(article, fu_id=fu_id)
+        blocks = build_article_blocks(article, fu_id=fu_id, date_str=date_str)
         new_page = call_with_retry(
             self.client.pages.create,
             parent={"page_id": parent_id},
@@ -421,7 +724,6 @@ class NotionImmunoManager:
         for r in table_rows:
             by_sub[r["subtable"]].append(r)
 
-        # Supprime les anciens blocs d'index (sans jamais toucher aux child_page)
         cursor = None
         old_blocks = []
         while True:
@@ -499,7 +801,6 @@ class NotionImmunoManager:
         if raw_id in folders_by_id:
             return raw_id, "thematic_folder", folders_by_id[raw_id], ""
 
-        # Fallback défensif par correspondance sur le nom ou le gène si l'ID a été légèrement altéré
         dest_name = (article.get("iuis_dest_name") or article.get("disease_or_topic") or "").lower().strip()
         gene_str = (article.get("gene_pathway") or "").upper()
         for r in rows_by_id.values():
@@ -508,51 +809,77 @@ class NotionImmunoManager:
             if r["gene"] and len(r["gene"]) >= 3 and re.search(rf"\b{re.escape(r['gene'].upper())}\b", gene_str):
                 return r["id"], "iuis_row", r["title"], r["table"]
 
-        # Dernier recours : dossier thématique Immunologie fondamentale / Classifications IUIS
         fallback_folder = "Immunologie fondamentale — Classifications IUIS & Registres ESID"
         fallback_id = self.cfg.get("thematic_folders", {}).get(fallback_folder)
         return fallback_id, "thematic_folder", fallback_folder, ""
 
-    def sync_all(self, classified_articles: List[Dict], iuis_rows: Optional[List[Dict]] = None):
+    def sync_all(
+        self,
+        classified_articles: List[Dict],
+        iuis_rows: Optional[List[Dict]] = None,
+        week_str: Optional[str] = None,
+        weekly_overview: str = "",
+        audio_url: str = "",
+        iso_date: Optional[str] = None,
+        update_spotlight: bool = True,
+    ):
         """
         Publie chaque article dans :
-          1. Le dossier 'Veille immunologie' (Section > Pathologie > 📄 Fiche Inbox)
-          2. La bibliothèque '🧬 Classification IUIS 2024' (Fiche maladie IUIS ou Dossier thématique)
+          1. La base inline '📰 Journal des Veilles Immunologie' (1 clic = fiche complète)
+          2. L'encadré '🆕 Cette semaine' en haut de 'Veille immunologie'
+          3. La bibliothèque '🧬 Classification IUIS 2024' (Fiche maladie IUIS ou Dossier thématique)
         Met à jour le statut IUIS et rafraîchit les index de sections concernés.
         """
         if not self.client:
             print("⚠️ Synchro Notion ignorée (client non initialisé).")
             return
 
+        week_label = week_str or datetime.now().strftime("%Y-W%W")
+        date_iso = iso_date or datetime.now().isoformat()
+        try:
+            date_label = datetime.fromisoformat(date_iso).strftime("%d/%m/%Y")
+        except Exception:
+            date_label = datetime.now().strftime("%d/%m/%Y")
+
         if iuis_rows is None:
             iuis_rows = self.query_live_iuis_rows()
+
+        db_id, ds_id = self.ensure_watch_database()
+        existing_by_url, existing_by_title = self.query_watch_db_existing(ds_id)
 
         rows_by_id = {r["id"]: r for r in iuis_rows}
         folders_by_id = {fid: fname for fname, fid in self.get_thematic_folders().items()}
         tables_to_refresh = set()
+        spotlight_entries = []
 
-        print(f"📂 Synchronisation de {len(classified_articles)} articles (Veille immunologie + Classification IUIS 2024)...")
+        print(f"📂 Synchronisation de {len(classified_articles)} articles (Journal des Veilles + Classification IUIS 2024)...")
 
         for article in classified_articles:
             title = article.get("title") or article.get("original_title") or "Article"
-            section_title = article.get("section", "Autres erreurs innées de l'immunité")
-            disease_title = article.get("disease_or_topic", "Pathologies non classées")
-
-            # Tentative de récupération du PDF Open Access si PMCID disponible
             pdf_bytes = fetch_open_access_pdf(article.get("pmcid", ""))
 
-            # --- 1. Dossier 'Veille immunologie' ---
-            section_id = self.find_or_create_child_page(self.root_page_id, section_title, icon_emoji="📂")
-            disease_id = self.find_or_create_child_page(section_id, disease_title, icon_emoji="📄")
-            self.create_article_page(disease_id, article, pdf_bytes=pdf_bytes)
-            print(f"   ✅ [Veille immunologie] {section_title} ➔ {disease_title} ➔ 📄 {title[:65]}")
-
-            # --- 2. Bibliothèque '🧬 Classification IUIS 2024' (ou Dossier thématique) ---
+            # Résolution de la destination IUIS 2024
             dest_id, dest_type, dest_name, table_name = self._resolve_iuis_destination(
                 article, rows_by_id, folders_by_id
             )
+
+            # --- 1. Base chronologique '📰 Journal des Veilles Immunologie' ---
+            watch_page_id = self.add_article_to_watch_db(
+                db_id=db_id,
+                article=article,
+                week_str=week_label,
+                iso_date=date_iso,
+                iuis_dest_id=dest_id,
+                existing_by_url=existing_by_url,
+                existing_by_title=existing_by_title,
+                pdf_bytes=pdf_bytes,
+            )
+            spotlight_entries.append({"article": article, "watch_page_id": watch_page_id})
+            print(f"   ✅ [Journal des Veilles] {week_label} ➔ 📄 {title[:65]}")
+
+            # --- 2. Bibliothèque '🧬 Classification IUIS 2024' (ou Dossier thématique) ---
             if dest_id:
-                self.create_article_page(dest_id, article, pdf_bytes=pdf_bytes)
+                self.create_article_page(dest_id, article, pdf_bytes=pdf_bytes, date_str=date_label)
                 if dest_type == "iuis_row":
                     print(f"   ✅ [Classification IUIS] {table_name} ➔ {dest_name} ➔ 📄 {title[:65]}")
                     row_info = rows_by_id.get(dest_id, {})
@@ -569,10 +896,20 @@ class NotionImmunoManager:
                 else:
                     print(f"   ✅ [Dossier thématique IUIS] {dest_name} ➔ 📄 {title[:65]}")
 
-        # Rafraîchissement des index cliquables des sections IUIS modifiées
+        # --- 3. Mise à jour de l'encadré '🆕 Cette semaine' en haut de 'Veille immunologie' ---
+        if update_spotlight and spotlight_entries:
+            self.update_weekly_spotlight(
+                week_str=week_label,
+                weekly_overview=weekly_overview,
+                audio_url=audio_url,
+                entries=spotlight_entries,
+                date_label=date_label,
+            )
+
+        # --- 4. Rafraîchissement des index cliquables des sections IUIS modifiées ---
         if tables_to_refresh:
             fresh_rows = self.query_live_iuis_rows()
             for tname in sorted(tables_to_refresh):
                 self.refresh_section(tname, rows=fresh_rows)
 
-        print("✅ Synchronisation Notion (Veille + Classification IUIS 2024) terminée avec succès.")
+        print("✅ Synchronisation Notion (Tableau de bord Veille + Classification IUIS 2024) terminée avec succès.")

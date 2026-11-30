@@ -104,10 +104,10 @@ def run_pipeline(days: int = 7, dry_run: bool = False, skip_audio: bool = False,
         print("⏭️ Étape audio ignorée.")
 
     # 4. Mise à jour du flux RSS Podcast
+    base_url = os.getenv("PODCAST_BASE_URL", "https://f-bm.github.io/immunology-curator").rstrip("/")
+    audio_url = f"{base_url}/archives/episode_{week_str}.mp3"
     if os.path.exists(audio_path):
         print("\n--- 📡 MISE À JOUR DU FLUX PODCAST RSS ---")
-        base_url = os.getenv("PODCAST_BASE_URL", "https://votre-compte.github.io/immunology-curator")
-        audio_url = f"{base_url}/archives/episode_{week_str}.mp3"
         episode_title = f"Immunologie Hebdo - Semaine {datetime.now().strftime('%W (%d/%m/%Y)')}"
         update_or_create_podcast_feed(
             feed_path="feed.xml",
@@ -117,10 +117,16 @@ def run_pipeline(days: int = 7, dry_run: bool = False, skip_audio: bool = False,
             audio_file_path=audio_path
         )
 
-    # 5. Rangement hiérarchique dans Notion (Veille immunologie + Classification IUIS 2024)
+    # 5. Tableau de bord Veille immunologie + Classification IUIS 2024
     if not dry_run:
-        print("\n--- 📂 RANGEMENT DANS NOTION (VEILLE + CLASSIFICATION IUIS 2024) ---")
-        notion_mgr.sync_all(classified_articles, iuis_rows=iuis_rows if iuis_rows else None)
+        print("\n--- 📂 RANGEMENT DANS NOTION (TABLEAU DE BORD VEILLE + CLASSIFICATION IUIS 2024) ---")
+        notion_mgr.sync_all(
+            classified_articles,
+            iuis_rows=iuis_rows if iuis_rows else None,
+            week_str=week_str,
+            weekly_overview=weekly_overview,
+            audio_url=audio_url if os.path.exists(audio_path) else "",
+        )
     else:
         print("⏭️ Mode DRY-RUN : Synchronisation Notion ignorée.")
 
