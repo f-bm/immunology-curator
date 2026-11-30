@@ -42,7 +42,7 @@ def _format_iuis_catalog(iuis_rows: Optional[List[Dict]], thematic_folders: Opti
 
 
 def _enrich_pubmed_metadata(classified: List[Dict], raw_articles: List[Dict]) -> List[Dict]:
-    """Réinjecte pmcid/doi depuis les articles PubMed bruts au cas où le LLM les omettrait."""
+    """Réinjecte pmcid, doi, url et l'abstract intégral original depuis PubMed."""
     by_url = {a.get("url", ""): a for a in raw_articles if a.get("url")}
     by_title = {a.get("title", "").lower().strip(): a for a in raw_articles if a.get("title")}
     for item in classified:
@@ -54,6 +54,8 @@ def _enrich_pubmed_metadata(classified: List[Dict], raw_articles: List[Dict]) ->
                 item["doi"] = src["doi"]
             if not item.get("url") and src.get("url"):
                 item["url"] = src["url"]
+            if src.get("abstract"):
+                item["abstract"] = src["abstract"]
     return classified
 
 

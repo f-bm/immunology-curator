@@ -130,6 +130,67 @@ def upload_pdf_bytes(client: Client, clean_name: str, pdf_bytes: bytes) -> str:
         return fu_id
 
 
+def build_abstract_blocks(abstract_text: str) -> List[Dict]:
+    """
+    Construit les blocs Notion pour afficher l'intégralité de l'abstract original
+    en respectant la limite de 2000 caractères par bloc et en mettant en gras les sous-titres structurés.
+    """
+    text = (abstract_text or "").strip()
+    if not text:
+        return []
+
+    blocks: List[Dict] = [
+        {"object": "block", "type": "divider", "divider": {}},
+        {
+            "object": "block",
+            "type": "heading_3",
+            "heading_3": {"rich_text": [{"type": "text", "text": {"content": "📝 Abstract (langue d'origine)"}}]},
+        },
+    ]
+
+    paragraphs = [p.strip() for p in re.split(r"\n\s*\n|\n", text) if p.strip()]
+    for para in paragraphs:
+        # Découpage sécurisé en morceaux <= 1900 caractères
+        remaining = para
+        first_chunk = True
+        while remaining:
+            if len(remaining) <= 1900:
+                chunk = remaining
+                remaining = ""
+            else:
+                split_at = remaining.rfind(". ", 0, 1900)
+                if split_at < 500:
+                    split_at = remaining.rfind(" ", 0, 1900)
+                if split_at < 500:
+                    split_at = 1900
+                else:
+                    split_at += 1
+                chunk = remaining[:split_at].strip()
+                remaining = remaining[split_at:].strip()
+
+            # Met en gras les préfixes structurés PubMed (ex: "BACKGROUND:", "METHODS:", "RESULTS:", "CONCLUSIONS:")
+            rt = []
+            if first_chunk:
+                m = re.match(r"^([A-Z][A-Z0-9 /,-]{1,35}:)\s*(.*)$", chunk, flags=re.DOTALL)
+                if m:
+                    rt.append({"type": "text", "text": {"content": m.group(1) + " "}, "annotations": {"bold": True}})
+                    if m.group(2):
+                        rt.append({"type": "text", "text": {"content": m.group(2)}})
+                else:
+                    rt.append({"type": "text", "text": {"content": chunk}})
+            else:
+                rt.append({"type": "text", "text": {"content": chunk}})
+
+            blocks.append({
+                "object": "block",
+                "type": "paragraph",
+                "paragraph": {"rich_text": rt},
+            })
+            first_chunk = False
+
+    return blocks
+
+
 def build_article_blocks(article: Dict, fu_id: Optional[str] = None, date_str: Optional[str] = None) -> List[Dict]:
     """
     Construit les blocs Notion au format exact de l'automatisation Inbox Immunologie.
@@ -217,8 +278,13 @@ def build_article_blocks(article: Dict, fu_id: Optional[str] = None, date_str: O
             "type": "paragraph",
             "paragraph": {"rich_text": [{"type": "text", "text": {"content": practice[:1950]}}]},
         },
-        {"object": "block", "type": "divider", "divider": {}},
     ])
+
+    abstract_blocks = build_abstract_blocks(article.get("abstract", ""))
+    if abstract_blocks:
+        blocks.extend(abstract_blocks)
+
+    blocks.append({"object": "block", "type": "divider", "divider": {}})
 
     if fu_id:
         blocks.extend([

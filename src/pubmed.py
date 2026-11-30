@@ -83,19 +83,20 @@ def fetch_recent_immunology_papers(days: int = 7, max_results: int = 60) -> List
 
     articles = []
     for article_node in root.findall(".//PubmedArticle"):
-        title = article_node.findtext(".//ArticleTitle", default="Sans titre").strip()
-        
-        # Concaténation de tous les paragraphes d'AbstractText
+        title_node = article_node.find(".//ArticleTitle")
+        title = "".join(title_node.itertext()).strip() if title_node is not None else "Sans titre"
+
+        # Concaténation intégrale de tous les paragraphes d'AbstractText (incluant balises <i>, <sub>, <sup>)
         abstract_nodes = article_node.findall(".//AbstractText")
         abstract_parts = []
         for node in abstract_nodes:
             label = node.get("Label")
-            text = node.text or ""
-            if label:
+            text = "".join(node.itertext()).strip()
+            if label and text:
                 abstract_parts.append(f"{label}: {text}")
             elif text:
                 abstract_parts.append(text)
-        abstract = "\n".join(abstract_parts).strip()
+        abstract = "\n\n".join(abstract_parts).strip()
 
         journal = article_node.findtext(".//Journal/Title", default="Revue inconnue").strip()
         pmid = article_node.findtext(".//MedlineCitation/PMID", default="").strip()
