@@ -11,6 +11,29 @@
       <itunes:category text="Medicine" />
     </itunes:category>
     <item>
+      <title>Immunologie Hebdo - Semaine 50 (14/12/2026)</title>
+      <description>## Synthèse de la veille immunologique — Tendances majeures de la semaine
+
+Cette semaine met en lumière une convergence remarquable entre **biologie structurale fondamentale**, **génomique fonctionnelle proactive** et **structuration nosologique et diagnostique** des erreurs innées de l'immunité (IEI) :
+
+1. **Mécanismes biophysiques de l'auto-inflammation (*Nature*)** : Une percée majeure décrypte comment la dissociation des protéines 14-3-3 déclenche une **condensation biomoléculaire régulée de la Pyrine (MEFV)**, étape précoce et indispensable à la nucléation des filaments PYD et au recrutement d'ASC/pro-caspase-1. Les mutations classiques de la FMF amplifient directement cette séparation de phase, ouvrant une nouvelle cible pharmacologique en amont de l'IL-1β.
+2. **Résolution proactive des VUS par CRISPR-SGE (*Journal of Human Immunity*)** : Pour la première fois dans des lymphocytes T humains primaires, une cartographie fonctionnelle par édition génomique de saturation couvre l'ensemble des 489 SNV de l'exon 5 d'*IL2RG* (X-SCID), avec 100 % de concordance ClinVar et 90 nouveaux variants perte de fonction identifiés. Ce paradigme transforme la gestion des urgences du dépistage néonatal par TREC.
+3. **Actualisation des référentiels cliniques et nosologiques (*Journal of Clinical Immunology* &amp; *Journal of Human Immunity*)** :
+   - Les **recommandations allemandes/API 2025** (22 sociétés savantes) passent au rang de guidelines fondées sur les preuves, consolidant les acronymes **ELVIS** et **GARFIELD** et intégrant les pathologies atopiques primaires, l'auto-inflammation et le dépistage néonatal.
+   - Un plaidoyer nosologique fort propose d'intégrer l'ensemble des **anomalies chromosomiques de grande taille** affectant l'immunité (trisomie 21, Turner, délétions) dans le cadre unifié des IEI.
+4. **Pont entre IEI monogéniques et rhumatologie inflammatoire (*Journal of Autoimmunity*)** : L'analyse intégrative de **106 déficits immunitaires monogéniques** avec arthrite révèle une survenue très précoce (26 % avant 2 ans, 88 % avant 17 ans) et relie les mécanismes GOF/LOF aux populations myéloïdes synoviales, aux macrophages MERTK+ et à l'axe **cGAS-STING-TBK1**.
+5. **Épidémiologie mondiale et disparités génomiques (*Journal of Clinical Immunology*)** : La revue systématique pakistanaise (328 patients reclassés selon IUIS 2024) rappelle le poids écrasant des CID (*RAG1/2*) et déficits phagocytaires (*ITGB2*, *CYBB*) dans les populations à forte consanguinité, ainsi que l'urgence de réduire un déficit de diagnostic moléculaire touchant encore 57 % des patients publiés.</description>
+      <pubDate>Mon, 14 Dec 2026 08:02:29 +0000</pubDate>
+      <guid>https://f-bm.github.io/immunology-curator/archives/episode_2026-W50.mp3</guid>
+      <enclosure url="https://f-bm.github.io/immunology-curator/archives/episode_2026-W50.mp3" length="2784672" type="audio/mpeg" />
+      <itunes:title>Immunologie Hebdo - Semaine 50 (14/12/2026)</itunes:title>
+      <itunes:summary>## Synthèse de la veille immunologique — Tendances majeures de la semaine
+
+Cette semaine met en lumière une convergence remarquable entre **biologie structurale fondamentale**, **génomique fonctionnelle proactive** et **structuration nosologique et diagnostique** des erreurs innées de l'immunité (IEI) :
+
+1. **Mécanismes biophysiques de l'auto-inflammation (*Nature*)** : Une percée majeure décrypte</itunes:summary>
+    </item>
+    <item>
       <title>Immunologie Hebdo - Semaine 48 (30/11/2026)</title>
       <description>## 🔬 Tendances majeures de la semaine en Immunologie Clinique
 
