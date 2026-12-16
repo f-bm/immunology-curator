@@ -1,0 +1,734 @@
+{
+  "hub_page_id": "42427562-91a0-81b2-9a9e-c30cd0528f54",
+  "hub_url": "https://app.notion.com/p/4242756291a081b29a9ec30cd0528f54",
+  "env_path": "",
+  "program": "DIU Immunothérapies ciblées des maladies inflammatoires et auto-immunes (2026-2027)",
+  "exam_date": "2027-06-18",
+  "items": [
+    {
+      "num": "01",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 01 : Cours introductif immunothérapies actuelle et à venir",
+      "authors": "Guillermo CARVAJAL ALEGRIA",
+      "dates": "05/10/2026 – 26/10/2026",
+      "notion_page_id": "42427562-91a0-81d9-8ba1-ea91c4d58bcf",
+      "pubmed_queries": [
+        "targeted immunotherapy autoimmune inflammatory diseases review[pt] 2022:2026[dp]",
+        "biologics targeted synthetic DMARDs bispecific CAR-T autoimmune diseases review[pt] 2023:2026[dp]",
+        "monoclonal antibodies cytokine blockade immune-mediated inflammatory diseases 2022:2026[dp]"
+      ],
+      "guideline_queries": "recommandations CRI Club Rhumatismes et Inflammations HAS immunothérapies ciblées biothérapies EULAR 2024 2025 2026",
+      "status": "done",
+      "completed_at": "2026-11-26",
+      "verified_pmids": 19
+    },
+    {
+      "num": "02",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 02 : Évaluation (efficacité / tolérance) des immunothérapies ciblées dans les différentes affections inflammatoires",
+      "authors": "Johanna KEDRA",
+      "dates": "12/10/2026 – 02/11/2026",
+      "notion_page_id": "42427562-91a0-8103-ad67-ee36c3584ab6",
+      "pubmed_queries": [
+        "(biologics OR \"targeted therapies\") AND (registries OR \"real-world\") AND (efficacy OR safety) AND (rheumatoid OR autoimmune OR inflammatory) AND 2021:2026[dp]",
+        "(DAS28 OR ASDAS OR SLEDAI OR BVAS OR \"treat-to-target\") AND (biologics OR DMARDs) AND (\"outcome measures\" OR remission) AND 2021:2026[dp]",
+        "(biologics OR \"JAK inhibitors\") AND (pharmacovigilance OR safety) AND (infection OR malignancy OR cardiovascular) AND 2022:2026[dp]"
+      ],
+      "guideline_queries": "HAS évaluation SMR ASMR immunothérapies ciblées registres AIR ORA REGATE EULAR points to consider",
+      "status": "done",
+      "completed_at": "2026-12-09",
+      "verified_pmids": 26
+    },
+    {
+      "num": "03",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 03 : Éducation thérapeutique et transition chez les patients sous immunothérapies ciblées",
+      "authors": "Christelle SORDET, Rouba BECHARA",
+      "dates": "19/10/2026 – 09/11/2026",
+      "notion_page_id": "42427562-91a0-81da-a0d2-d798a2c25b0f",
+      "pubmed_queries": [
+        "patient education self-management biologics rheumatic inflammatory diseases EULAR 2020:2026[dp]",
+        "transitional care adolescents young adults rheumatic autoimmune diseases biologics EULAR PReS 2020:2026[dp]",
+        "adherence therapeutic patient education biologic therapy autoimmune diseases 2021:2026[dp]"
+      ],
+      "guideline_queries": "HAS éducation thérapeutique ETP biothérapies transition pédiatrie adulte FAI2R EULAR PReS recommandations",
+      "status": "done",
+      "completed_at": "2026-12-11",
+      "verified_pmids": 8
+    },
+    {
+      "num": "04",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 04 : Évaluation médico-économique des immunothérapies ciblées",
+      "authors": "Bruno FAUTREL",
+      "dates": "26/10/2026 – 16/11/2026",
+      "notion_page_id": "42427562-91a0-81e1-8bf6-f010eb51a58c",
+      "pubmed_queries": [
+        "cost-effectiveness health economics biologics targeted therapies rheumatoid arthritis inflammatory diseases 2021:2026[dp]",
+        "Fautrel[au] biologic cost-effectiveness OR tapering OR biosimilars 2018:2026[dp]",
+        "QALY ICER budget impact biologics biosimilars autoimmune diseases 2021:2026[dp]"
+      ],
+      "guideline_queries": "HAS CEESP évaluation médico-économique RDCR QALY biothérapies médicaments d'exception liste en sus France",
+      "status": "done",
+      "completed_at": "2026-12-14",
+      "verified_pmids": 16
+    },
+    {
+      "num": "05",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 05 : Les biosimilaires",
+      "authors": "Guillermo CARVAJAL ALEGRIA, Anna MOLTO",
+      "dates": "02/11/2026 – 23/11/2026",
+      "notion_page_id": "42427562-91a0-8187-a16e-c12d5c5021d4",
+      "pubmed_queries": [
+        "biosimilars rheumatology inflammatory diseases switching interchangeability nocebo effect 2021:2026[dp]",
+        "EMA FDA biosimilar interchangeability immunogenicity monoclonal antibodies 2022:2026[dp]",
+        "biosimilars adalimumab infliximab rituximab tocilizumab ustekinumab clinical evidence 2022:2026[dp]"
+      ],
+      "guideline_queries": "ANSM HAS EMA interchangeabilité substitution biosimilaires SFR CRI recommandations nocebo",
+      "status": "done",
+      "completed_at": "2026-12-16",
+      "verified_pmids": 15
+    },
+    {
+      "num": "06",
+      "part": "I",
+      "part_label": "I. Données générales",
+      "template": "general",
+      "title": "Cours 06 : Immunothérapies et grossesse",
+      "authors": "Amandine DERNONCOURT, Anna MOLTO, Nathalie COSTEDOAT",
+      "dates": "09/11/2026 – 30/11/2026",
+      "notion_page_id": "42427562-91a0-8162-9369-c944a6214d0a",
+      "pubmed_queries": [
+        "EULAR points to consider antirheumatic drugs pregnancy lactation biologics 2024:2026[dp]",
+        "biologics targeted therapies pregnancy breastfeeding neonatal vaccines placental transfer FcRn 2021:2026[dp]",
+        "Costedoat-Chalumeau[au] OR Molto[au] pregnancy biologics autoimmune diseases 2020:2026[dp]"
+      ],
+      "guideline_queries": "CRAT EULAR 2025 ACR grossesse allaitement biothérapies anti-TNF rituximab JAKi vaccins vivants nourrisson",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "07",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 07 : Ciblage du TNF",
+      "authors": "Jacques MOREL, Claire REMPENAULT",
+      "dates": "16/11/2026 – 07/12/2026",
+      "notion_page_id": "42427562-91a0-8154-8773-c1b5af18f4bc",
+      "pubmed_queries": [
+        "TNF inhibitors infliximab adalimumab etanercept certolizumab golimumab mechanism immunogenicity resistance review[pt] 2021:2026[dp]",
+        "anti-TNF therapeutic drug monitoring anti-drug antibodies paradoxical reactions safety 2021:2026[dp]",
+        "TNF blockade rheumatoid arthritis spondyloarthritis IBD uveitis DADA2 clinical trials 2021:2026[dp]"
+      ],
+      "guideline_queries": "fiches pratiques CRI anti-TNF PNDS HAS recommandations EULAR ESCMID ESGICH tuberculose latente",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "08",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 08 : Ciblage de l'IL-6",
+      "authors": "Jacques MOREL, Maxime SAMSON",
+      "dates": "23/11/2026 – 14/12/2026",
+      "notion_page_id": "42427562-91a0-818d-9f56-cc326a0730a3",
+      "pubmed_queries": [
+        "interleukin-6 inhibition tocilizumab sarilumab satralizumab siltuximab classic trans-signaling review[pt] 2021:2026[dp]",
+        "tocilizumab giant cell arteritis rheumatoid arthritis systemic sclerosis ILD Castleman CRS 2021:2026[dp]",
+        "anti-IL-6 safety infection CRP suppression diverticular perforation dyslipidemia neutropenia 2020:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI tocilizumab sarilumab PNDS artérite cellules géantes ACG sclérodermie PR AJI EULAR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "09",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 09 : Ciblage de l'IL-1",
+      "authors": "Stéphane MITROVIC, Véronique HENTGEN",
+      "dates": "30/11/2026 – 21/12/2026",
+      "notion_page_id": "42427562-91a0-8150-907a-eb2d2af70154",
+      "pubmed_queries": [
+        "interleukin-1 inhibition anakinra canakinumab rilonacept inflammasome autoinflammatory diseases review[pt] 2021:2026[dp]",
+        "anakinra canakinumab Still disease CAPS FMF TRAPS MKD pericarditis gout macrophage activation syndrome 2021:2026[dp]",
+        "IL-1 blockade efficacy resistance safety pharmacokinetics clinical trials 2021:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI anakinra canakinumab PNDS FMF CAPS TRAPS MKD maladie de Still EULAR PReS 2024",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "10",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 10 : Ciblage de l'axe IL-23/IL-17",
+      "authors": "Corinne MICELI",
+      "dates": "07/12/2026 – 28/12/2026",
+      "notion_page_id": "42427562-91a0-81f8-a6e7-de28e349239a",
+      "pubmed_queries": [
+        "IL-23 IL-17 axis inhibitors secukinumab ixekizumab bimekizumab brodalumab guselkumab risankizumab ustekinumab review[pt] 2022:2026[dp]",
+        "IL-17 versus IL-23 inhibition psoriasis psoriatic arthritis axial spondyloarthritis IBD paradox candidiasis 2022:2026[dp]",
+        "bimekizumab IL-17A IL-17F dual inhibition mirikizumab guselkumab clinical trials 2022:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI anti-IL-17 anti-IL-23 sécukinumab ixékizumab bimékizumab guselkumab risankizumab EULAR GRAPPA SFR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "11",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 11 : Ciblage des IFNs",
+      "authors": "Éric HACHULLA, Marie-Louise FRÉMOND",
+      "dates": "14/12/2026 – 04/01/2027",
+      "notion_page_id": "42427562-91a0-81c4-b153-fb71300b9e69",
+      "pubmed_queries": [
+        "type I interferon inhibition anifrolumab IFNAR1 systemic lupus erythematosus interferonopathies review[pt] 2022:2026[dp]",
+        "emapalumab interferon-gamma blockade HLH macrophage activation syndrome clinical trials 2021:2026[dp]",
+        "anifrolumab litifilimab daxdilimab pDC interferon pathway autoimmune diseases safety herpes zoster 2022:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI anifrolumab PNDS lupus systémique interféronopathies de type I SAVI AGS émapalumab HLH EULAR 2023 2025",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "12",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 12 : Ciblage du LB",
+      "authors": "Samuel BITOUN, David LAUNAY",
+      "dates": "28/12/2026 – 18/01/2027",
+      "notion_page_id": "42427562-91a0-81ed-b7f4-eeb2775822f4",
+      "pubmed_queries": [
+        "B-cell targeted therapy rituximab obinutuzumab belimumab ianalumab inebilizumab telitacicept autoimmune diseases review[pt] 2022:2026[dp]",
+        "anti-CD20 hypogammaglobulinemia hepatitis B reactivation infection safety ESGICH autoimmune diseases 2021:2026[dp]",
+        "obinutuzumab lupus nephritis REGENCY belimumab daratumumab B-cell depletion resistance tissue-resident B cells 2023:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI rituximab bélimumab PNDS vascularites ANCA lupus Sjögren ESCMID ESGICH VHB hypogammaglobulinémie",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "13",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 13 : Ciblage des voies de co-stimulation",
+      "authors": "Arnaud CONSTANTIN",
+      "dates": "04/01/2027 – 25/01/2027",
+      "notion_page_id": "42427562-91a0-8140-804d-f1460deb74f2",
+      "pubmed_queries": [
+        "costimulation blockade abatacept CTLA4-Ig CD28 CD80 CD86 rheumatoid arthritis ACPA CTLA4 haploinsufficiency LRBA 2021:2026[dp]",
+        "CD40 CD40L blockade dazodalibep frexalimab dapirolizumab iscalimab autoimmune diseases clinical trials 2022:2026[dp]",
+        "OX40 OX40L ICOS costimulatory pathways targeted immunotherapy autoimmune inflammatory diseases 2022:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI abatacept recommandations SFR EULAR polyarthrite rhumatoïde AJI haploinsuffisance CTLA4 LRBA",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "14",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 14 : Ciblage des voies de signalisation intracellulaires",
+      "authors": "Marie-Élise TRUCHETET, Jérôme AVOUAC",
+      "dates": "11/01/2027 – 01/02/2027",
+      "notion_page_id": "42427562-91a0-81c2-a769-d14337c9f378",
+      "pubmed_queries": [
+        "JAK inhibitors TYK2 deucravacitinib BTK inhibitors SYK PDE4 apremilast intracellular signaling autoimmune diseases review[pt] 2022:2026[dp]",
+        "JAK inhibitor safety ORAL Surveillance EMA PRAC cardiovascular malignancy VTE herpes zoster 2022:2026[dp]",
+        "BTK inhibitors remibrutinib fenebrutinib IRAK4 mTOR sirolimus autoimmune inflammatory diseases 2022:2026[dp]"
+      ],
+      "guideline_queries": "fiches CRI inhibiteurs de JAK EMA PRAC ANSM sécurité cardiovasculaire cancers aprémilast deucravacitinib EULAR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "15",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 15 : Immunothérapies cellulaires",
+      "authors": "Marc SCHERLINGER, Zahir AMOURA",
+      "dates": "18/01/2027 – 08/02/2027",
+      "notion_page_id": "42427562-91a0-8134-a47e-ca9c8bd41457",
+      "pubmed_queries": [
+        "CAR-T cell therapy CD19 autoimmune diseases systemic lupus systemic sclerosis myositis immune reset 2022:2026[dp]",
+        "bispecific T-cell engagers teclistamab blinatumomab Treg cell therapy CAAR-T autoimmune diseases 2023:2026[dp]",
+        "CAR-T CRS ICANS ICAHT safety lymphodepletion autoimmune diseases long-term follow-up 2023:2026[dp]"
+      ],
+      "guideline_queries": "recommandations EBMT EULAR CAR-T maladies auto-immunes lupus myosites sclérodermie CRS ICANS",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "16",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 16 : Thérapies géniques",
+      "authors": "Yves-Marie PERS",
+      "dates": "25/01/2027 – 15/02/2027",
+      "notion_page_id": "42427562-91a0-815a-a22a-eb8c4a050d9d",
+      "pubmed_queries": [
+        "gene therapy CRISPR gene editing inborn errors of immunity autoimmune inflammatory diseases review[pt] 2022:2026[dp]",
+        "lentiviral AAV in vivo gene therapy base editing prime editing immunology rheumatology 2022:2026[dp]",
+        "RNA therapeutics siRNA ASO mRNA CAR-T in vivo autoimmune inflammatory diseases 2023:2026[dp]"
+      ],
+      "guideline_queries": "HAS EMA thérapies géniques thérapies innovantes MTI EBMT IEWP maladies rares immunologiques",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "17",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 17 : Immunoglobulines polyvalentes (IgIV / IgSC)",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-81dd-b97c-dc2aaacacd4d",
+      "pubmed_queries": [
+        "intravenous subcutaneous immunoglobulin mechanism of action FcRn FcgammaRIIB sialylation autoimmune diseases review[pt] 2021:2026[dp]",
+        "IVIG SCIG facilitated fSCIG primary immunodeficiency ITP myositis CIDP Kawasaki clinical trials 2021:2026[dp]",
+        "immunoglobulin therapy adverse effects thrombosis hemolysis aseptic meningitis renal failure safety 2020:2026[dp]"
+      ],
+      "guideline_queries": "ANSM HAS priorisation immunoglobulines humaines polyvalentes INESSS 2025 PNDS CRI EULAR IgIV IgSC grossesse CRAT",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "18",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 18 : DMARDs conventionnels (csDMARDs)",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-81cc-b6a2-d867508f3e78",
+      "pubmed_queries": [
+        "methotrexate leflunomide sulfasalazine hydroxychloroquine mechanism of action adenosine immunology review[pt] 2021:2026[dp]",
+        "mycophenolate mofetil azathioprine TPMT NUDT15 autoimmune diseases efficacy safety guidelines 2021:2026[dp]",
+        "conventional synthetic DMARDs methotrexate hepatotoxicity pneumonitis retinopathy hydroxychloroquine safety EULAR 2021:2026[dp]"
+      ],
+      "guideline_queries": "recommandations SFR EULAR méthotrexate léflunomide hydroxychloroquine rétinopathie azathioprine MMF CRI CRAT grossesse PNDS HAS",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "19",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 19 : La colchicine",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-814f-9f98-e5ed49f49174",
+      "pubmed_queries": [
+        "colchicine mechanism of action tubulin NLRP3 pyrin inflammasome neutrophil autoinflammatory diseases review[pt] 2021:2026[dp]",
+        "colchicine familial Mediterranean fever Behcet recurrent pericarditis gout cardiovascular COLCOT LoDoCo2 2020:2026[dp]",
+        "colchicine resistance toxicity CYP3A4 P-glycoprotein drug interactions macrolides renal impairment 2020:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français FMF fièvre méditerranéenne familiale Behçet péricardite récidivante ANSM toxicité colchicine interactions CRAT EULAR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "20",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 20 : Ciblage de la voie PI3K-AKT-mTOR",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-814a-9f1b-dda561ab8791",
+      "pubmed_queries": [
+        "sirolimus everolimus mTOR inhibition ALPS IPEX autoimmune cytopenias SLE vasculitis Treg review[pt] 2021:2026[dp]",
+        "leniolisib PI3K delta inhibitor activated PI3K delta syndrome APDS clinical trial long-term 2022:2026[dp]",
+        "PI3K AKT mTOR pathway inhibitors safety pneumonitis stomatitis dyslipidemia PJP CMV ESGICH 2020:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français ALPS IPEX cytopénies auto-immunes APDS léniolisib sirolimus évérolimus HAS ESCMID ESGICH mTOR PI3K CRAT",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "21",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 21 : Ciblage de la calcineurine",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-81e6-a5ad-ec582d0580e2",
+      "pubmed_queries": [
+        "calcineurin inhibitors cyclosporine tacrolimus voclosporin NFAT mechanism autoimmune diseases review[pt] 2021:2026[dp]",
+        "voclosporin AURORA lupus nephritis tacrolimus myositis antisynthetase uveitis Behcet clinical trials 2021:2026[dp]",
+        "calcineurin inhibitors nephrotoxicity hypertension neurotoxicity PRES CYP3A4 therapeutic drug monitoring safety 2020:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français lupus néphrite lupique myosites HAS EULAR KDIGO 2024 voclosporine tacrolimus ciclosporine CRAT grossesse",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "22",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 22 : Ciblage du complément",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-815c-9a4b-d79b4e3a104c",
+      "pubmed_queries": [
+        "complement inhibitors eculizumab ravulizumab avacopan pegcetacoplan iptacopan sutimlimab autoimmune diseases review[pt] 2022:2026[dp]",
+        "avacopan ADVOCATE ANCA vasculitis eculizumab ravulizumab myasthenia gravis NMOSD aHUS PNH sutimlimab CAD 2021:2026[dp]",
+        "complement inhibition meningococcal infection vaccination prophylaxis penicillin safety ESGICH 2021:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français SHU atypique HPN vascularites ANCA avacopan myasthénie NMOSD maladie des agglutinines froides HAS EULAR ESCMID ESGICH méningocoque",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "23",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 23 : Les agents alkylants",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-81fd-8c3b-fcb5aaa2798a",
+      "pubmed_queries": [
+        "cyclophosphamide Euro-Lupus CYCLOPS pulsed intravenous autoimmune vasculitis lupus nephritis systemic sclerosis review[pt] 2021:2026[dp]",
+        "cyclophosphamide cumulative dose toxicity hemorrhagic cystitis mesna ovarian failure fertility preservation malignancy 2020:2026[dp]",
+        "alkylating agents cyclophosphamide chlorambucil severe refractory autoimmune diseases guidelines EULAR 2021:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français lupus vascularites nécrosantes sclérodermie cyclophosphamide Euro-Lupus mesna préservation fertilité prophylaxie PJP EULAR CRAT HAS",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "24",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 24 : Ciblage du FcRn",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-81c4-926c-d4cf25a44123",
+      "pubmed_queries": [
+        "FcRn inhibitors efgartigimod rozanolixizumab nipocalimab batoclimab mechanism IgG recycling autoimmune diseases review[pt] 2022:2026[dp]",
+        "efgartigimod ADAPT ADHERE ADVANCE myasthenia gravis CIDP ITP pemphigus myositis Sjogren clinical trials 2022:2026[dp]",
+        "neonatal Fc receptor blockade safety hypoalbuminemia lipid profile infections vaccines placental transfer 2022:2026[dp]"
+      ],
+      "guideline_queries": "HAS EMA efgartigimod rozanolixizumab nipocalimab myasthénie auto-immune PIDC PTI Sjögren myosites PNDS recommandations 2024 2025 2026",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "25",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "mechanism",
+      "title": "Cours 25 : Antibioprophylaxie et prophylaxies anti-infectieuses dans les déficits immunitaires",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-8113-87e2-e5c0baa837a0",
+      "pubmed_queries": [
+        "antimicrobial prophylaxis primary immunodeficiency inborn errors of immunity trimethoprim-sulfamethoxazole azithromycin itraconazole review[pt] 2020:2026[dp]",
+        "azithromycin prophylaxis primary antibody deficiency CVID bronchiectasis randomized controlled trial 2019:2026[dp]",
+        "antifungal antiviral prophylaxis CGD SCID STAT1 GOF STAT3 HIES complement deficiency microbiome resistance 2020:2026[dp]"
+      ],
+      "guideline_queries": "CEREDIH ESID recommandations prophylaxie anti-infectieuse déficits immunitaires primitifs cotrimoxazole azithromycine itraconazole pénicilline V PNDS HAS",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "26",
+      "part": "II",
+      "part_label": "II. Les mécanismes d'action",
+      "template": "general",
+      "title": "Cours 26 : Vaccinations chez les patients immunodéficients et immunosupprimés",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section II",
+      "notion_page_id": "42627562-91a0-818c-abed-e7c6b9d2d9d6",
+      "pubmed_queries": [
+        "vaccination guidelines inborn errors of immunity primary immunodeficiency live attenuated vaccines ESID IDF 2021:2026[dp]",
+        "EULAR recommendations vaccination adult pediatric autoimmune inflammatory rheumatic diseases biologics immunosuppressants 2020:2026[dp]",
+        "pneumococcal conjugate PCV20 recombinant zoster Shingrix HPV influenza COVID-19 immunocompromised close contacts cocooning 2022:2026[dp]"
+      ],
+      "guideline_queries": "HCSP HAS calendrier vaccinal immunodéprimés EULAR PReS ESID CEREDIH vaccins vivants contre-indications Shingrix Prevnar 20 Capvaxive nourrisson exposé biothérapies",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "27",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 27 : Déficits immunitaires primitifs (IEI)",
+      "authors": "Module complémentaire DIU",
+      "dates": "Module complémentaire — Section III",
+      "notion_page_id": "42627562-91a0-8148-a1ce-e826c6505db1",
+      "pubmed_queries": [
+        "targeted therapy precision medicine inborn errors of immunity PIRD JAK inhibitors abatacept leniolisib review[pt] 2022:2026[dp]",
+        "inborn errors of immunity IUIS 2024 management IgRT HSCT gene therapy ESID EBMT guidelines 2023:2026[dp]",
+        "CTLA4 LRBA APDS STAT1 GOF STAT3 GOF IPEX CGD SCID targeted treatment clinical outcomes 2022:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français déficits immunitaires héréditaires CEREDIH HAS ESID EBMT IEWP 2025 2026 ERN-RITA thérapies ciblées IgRT allogreffe thérapie génique",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "28",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 28 : Maladies auto-inflammatoires de l'adulte",
+      "authors": "Sophie GEORGIN-LAVIALLE",
+      "dates": "10/05/2027 – 31/05/2027",
+      "notion_page_id": "42427562-91a0-8154-bcc9-ea1cf84264ca",
+      "pubmed_queries": [
+        "adult-onset Still disease VEXAS syndrome Schnitzler FMF adult autoinflammatory diseases targeted therapy 2022:2026[dp]",
+        "Georgin-Lavialle[au] VEXAS OR FMF OR autoinflammatory OR Still treatment 2022:2026[dp]",
+        "VEXAS UBA1 ruxolitinib azacitidine tocilizumab anakinra HSCT clinical outcomes 2023:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français FMF fièvre méditerranéenne familiale maladie de Still de l'adulte VEXAS Schnitzler CeRéMAIA HAS EULAR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "29",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 29 : Polyarthrite rhumatoïde",
+      "authors": "Jacques MOREL, Jérôme AVOUAC",
+      "dates": "01/02/2027 – 22/02/2027",
+      "notion_page_id": "42427562-91a0-8128-ad85-e1031e927b42",
+      "pubmed_queries": [
+        "EULAR recommendations management rheumatoid arthritis 2022 OR 2025 OR 2026[dp]",
+        "difficult-to-treat rheumatoid arthritis targeted therapies switching tapering clinical trials 2022:2026[dp]",
+        "rheumatoid arthritis ILD cardiovascular comorbidity biologic JAK inhibitor selection 2022:2026[dp]"
+      ],
+      "guideline_queries": "recommandations SFR 2024 2025 EULAR polyarthrite rhumatoïde HAS méthotrexate bDMARD tsDMARD PR difficile à traiter",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "30",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 30 : Rhumatisme psoriasique / spondylarthrite",
+      "authors": "Philippe GOUPILLE, Daniel WENDLING",
+      "dates": "15/02/2027 – 08/03/2027",
+      "notion_page_id": "42427562-91a0-819a-848f-e289a6c99d16",
+      "pubmed_queries": [
+        "ASAS-EULAR recommendations axial spondyloarthritis management 2022:2026[dp]",
+        "EULAR recommendations psoriatic arthritis management 2023 OR 2024 OR 2025[dp]",
+        "spondyloarthritis psoriatic arthritis TNF IL-17 IL-23 JAK inhibitors uveitis IBD selection 2022:2026[dp]"
+      ],
+      "guideline_queries": "recommandations SFR spondyloarthrites rhumatisme psoriasique ASAS EULAR 2023 2024 GRAPPA HAS",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "31",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 31 : Syndrome de Sjögren",
+      "authors": "Divi CORNEC, Gaetane NOCTURNE",
+      "dates": "22/02/2027 – 15/03/2027",
+      "notion_page_id": "42427562-91a0-8166-bb89-f595fb94610d",
+      "pubmed_queries": [
+        "Sjogren disease targeted therapy ianalumab dazodalibep iscalimab nipocalimab rituximab belimumab clinical trials 2022:2026[dp]",
+        "EULAR recommendations management Sjogren syndrome ESSDAI systemic manifestations 2020:2026[dp]",
+        "Nocturne[au] OR Cornec[au] Sjogren biologic OR pathogenesis OR lymphoma 2021:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français syndrome de Sjögren HAS FAI2R recommandations EULAR ESSDAI ianalumab rituximab",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "32",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 32 : Lupus",
+      "authors": "Christophe RICHEZ, Marie-Élise TRUCHETET, Noémie GENSOUS",
+      "dates": "01/03/2027 – 22/03/2027",
+      "notion_page_id": "42427562-91a0-814b-952a-c8bac515f815",
+      "pubmed_queries": [
+        "EULAR recommendations management systemic lupus erythematosus 2023 OR 2024 OR 2025[dp]",
+        "lupus nephritis belimumab voclosporin obinutuzumab REGENCY anifrolumab clinical trials 2022:2026[dp]",
+        "systemic lupus erythematosus CAR-T CD19 telitacicept litifilimab deucravacitinib 2023:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français lupus systémique HAS 2024 2025 EULAR KDIGO néphrite lupique bélimumab anifrolumab obinutuzumab",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "33",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 33 : Vascularites",
+      "authors": "Pierre-André JARROT, Baptiste CHEVET",
+      "dates": "08/03/2027 – 29/03/2027",
+      "notion_page_id": "42427562-91a0-81c5-8cb8-e807dd4739d3",
+      "pubmed_queries": [
+        "EULAR recommendations ANCA-associated vasculitis rituximab avacopan mepolizumab benralizumab 2022:2026[dp]",
+        "EULAR recommendations large vessel vasculitis giant cell arteritis Takayasu tocilizumab upadacitinib 2023:2026[dp]",
+        "Behcet polyarteritis nodosa cryoglobulinemic vasculitis biologics targeted therapy 2022:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français vascularites nécrosantes systémiques ANCA artérite à cellules géantes Takayasu Behçet GFEV HAS EULAR",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "34",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 34 : Sclérodermie",
+      "authors": "Marie-Élise TRUCHETET, Grégory PUGNET",
+      "dates": "15/03/2027 – 05/04/2027",
+      "notion_page_id": "42427562-91a0-81af-a13e-f499ae749a6c",
+      "pubmed_queries": [
+        "EULAR recommendations treatment systemic sclerosis 2023 OR 2024 OR 2025[dp]",
+        "systemic sclerosis ILD rituximab tocilizumab mycophenolate nintedanib autologous HSCT CAR-T 2022:2026[dp]",
+        "systemic sclerosis targeted therapies pulmonary arterial hypertension skin fibrosis clinical trials 2022:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français sclérodermie systémique HAS FAI2R recommandations EULAR 2023 2024 rituximab tocilizumab nintédanib autogreffe",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "35",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 35 : Myosites inflammatoires",
+      "authors": "Alain MEYER, Yves ALLENBACH",
+      "dates": "22/03/2027 – 12/04/2027",
+      "notion_page_id": "42427562-91a0-8145-b642-d5c6a8648086",
+      "pubmed_queries": [
+        "idiopathic inflammatory myopathies dermatomyositis antisynthetase IMNM treatment IVIG rituximab JAK inhibitors 2022:2026[dp]",
+        "anti-MDA5 dermatomyositis rapidly progressive ILD triple therapy JAK inhibitors plasmapheresis 2022:2026[dp]",
+        "myositis CAR-T CD19 anifrolumab efgartigimod brepocitinib clinical trials 2023:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français myopathies inflammatoires dermatomyosite syndrome des antisynthétases myopathie nécrosante HAS FAI2R",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "36",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 36 : Psoriasis et autres maladies dermatologiques",
+      "authors": "Axel VILLANI et collaborateurs",
+      "dates": "29/03/2027 – 19/04/2027",
+      "notion_page_id": "42427562-91a0-81f4-8d7b-ea108c1c8713",
+      "pubmed_queries": [
+        "EuroGuiDerm psoriasis atopic dermatitis hidradenitis suppurativa biologics JAK inhibitors guidelines 2022:2026[dp]",
+        "dupilumab tralokinumab lebrikizumab nemolizumab upadacitinib abrocitinib atopic dermatitis prurigo 2022:2026[dp]",
+        "spesolimab generalized pustular psoriasis secukinumab bimekizumab hidradenitis suppurativa rituximab pemphigus alopecia areata 2022:2026[dp]"
+      ],
+      "guideline_queries": "recommandations SFD EuroGuiDerm psoriasis dermatite atopique hidradénite suppurée pemphigus PNDS HAS spésolimab",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "37",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 37 : MICI",
+      "authors": "Nassim HAMMOUDI",
+      "dates": "12/04/2027 – 03/05/2027",
+      "notion_page_id": "42427562-91a0-8171-adf8-df7c8aff2cab",
+      "pubmed_queries": [
+        "ECCO guidelines Crohn disease ulcerative colitis biologics JAK inhibitors S1P modulators 2022:2026[dp]",
+        "risankizumab guselkumab mirikizumab upadacitinib vedolizumab ozanimod etrasimod IBD SEQUENCE trial 2022:2026[dp]",
+        "dual targeted therapy TL1A inhibitors inflammatory bowel disease treat-to-target STRIDE-II 2022:2026[dp]"
+      ],
+      "guideline_queries": "recommandations ECCO 2024 GETAID HAS maladie de Crohn rectocolite hémorragique RCH STRIDE-II biothérapies",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "38",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 38 : Cytopénies auto-immunes",
+      "authors": "Marc MICHEL, Bertrand GODEAU",
+      "dates": "19/04/2027 – 10/05/2027",
+      "notion_page_id": "42427562-91a0-81e0-8928-ef6e5d8db717",
+      "pubmed_queries": [
+        "immune thrombocytopenia ITP TPO-RA rituximab fostamatinib rilzabrutinib efgartigimod daratumumab 2022:2026[dp]",
+        "autoimmune hemolytic anemia warm AIHA cold agglutinin disease sutimlimab rituximab FcRn complement 2022:2026[dp]",
+        "Michel M[au] OR Godeau B[au] ITP OR AIHA OR Evans syndrome targeted therapy 2021:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français purpura thrombopénique immunologique PTI anémie hémolytique auto-immune AHAI syndrome d'Evans CeReCAI HAS 2024",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "39",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 39 : Arthrite juvénile idiopathique",
+      "authors": "Pierre QUARTIER, Florence AESCHLIMANN",
+      "dates": "26/04/2027 – 17/05/2027",
+      "notion_page_id": "42427562-91a0-810c-8ac6-d83a2a50ca22",
+      "pubmed_queries": [
+        "juvenile idiopathic arthritis systemic JIA EULAR PReS ACR guidelines anakinra canakinumab tocilizumab 2022:2026[dp]",
+        "juvenile idiopathic arthritis polyarticular ERA psoriatic uveitis adalimumab tofacitinib baricitinib secukinumab 2022:2026[dp]",
+        "macrophage activation syndrome systemic JIA emapalumab JAK inhibitors lung disease sJIA-LD 2022:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français arthrite juvénile idiopathique AJI HAS FAI2R SOFREMIP recommandations EULAR PReS 2024 maladie de Still",
+      "status": "pending",
+      "completed_at": null
+    },
+    {
+      "num": "40",
+      "part": "III",
+      "part_label": "III. Par pathologie",
+      "template": "pathology",
+      "title": "Cours 40 : Maladies systémiques de l'enfant",
+      "authors": "Isabelle MELKI, Alexandre BELOT",
+      "dates": "03/05/2027 – 24/05/2027",
+      "notion_page_id": "42427562-91a0-8172-bb78-ec21f2387ae5",
+      "pubmed_queries": [
+        "pediatric systemic lupus erythematosus juvenile dermatomyositis vasculitis biologics JAK inhibitors belimumab 2022:2026[dp]",
+        "pediatric monogenic autoinflammatory diseases type I interferonopathies SAVI CANDLE DADA2 CAPS treatment 2022:2026[dp]",
+        "Belot A[au] OR Melki I[au] pediatric systemic autoimmune OR interferonopathy OR lupus treatment 2021:2026[dp]"
+      ],
+      "guideline_queries": "PNDS français lupus pédiatrique dermatomyosite juvénile vascularites pédiatriques interféronopathies FAI2R SHARE HAS",
+      "status": "pending",
+      "completed_at": null
+    }
+  ]
+}

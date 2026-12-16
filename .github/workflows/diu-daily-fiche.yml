@@ -1,0 +1,76 @@
+name: DIU Immunothérapies ciblées — Fiche quotidienne (Cloud)
+
+on:
+  schedule:
+    # Tous les jours à 07h00 UTC (08h00 heure de Paris en hiver / 09h00 en été)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    inputs:
+      course:
+        description: 'Numéro de cours optionnel (ex: 06, 07) — vide = prochain en attente selon Notion'
+        required: false
+        default: ''
+      force:
+        description: 'Regénérer même si déjà terminé (true/false)'
+        required: false
+        default: 'false'
+      dry_run:
+        description: 'Test sans écriture Notion (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diu-daily-fiche
+  cancel-in-progress: false
+
+jobs:
+  daily-diu-fiche:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupération du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installation des dépendances
+        run: |
+          pip install --upgrade pip
+          pip install python-dotenv notion-client
+
+      - name: Deep Research Multi-Agents (PubMed JIF > 4 + PNDS + Illustrations 2K) & Publication Notion
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.course }}" ]; then
+            ARGS="$ARGS --course ${{ github.event.inputs.course }}"
+          fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 -W ignore diu-immunotherapie/generate_weekly_fiche.py $ARGS
+
+      - name: Sauvegarde de la progression (queue.json uniquement)
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add diu-immunotherapie/queue.json
+          if ! git diff --cached --quiet; then
+            git commit -m "DIU Immunothérapies: progression $(date -u +%Y-%m-%d) [skip ci]"
+            git pull --rebase origin main
+            git push
+          else
+            echo "Aucune mise à jour de queue.json à committer."
+          fi

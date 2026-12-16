@@ -12,3 +12,7 @@ __pycache__/
 *.pyo
 .DS_Store
 *.swp
+
+# Fiches DIU générées (stockées uniquement dans Notion)
+diu-immunotherapie/fiches/
+diu-immunotherapie/*.log
