@@ -1,9 +1,9 @@
-name: DIU Immunothérapies ciblées — Fiche quotidienne (Cloud)
+name: DIU Immunothérapies ciblées — Fiche Mar/Jeu/Sam (Cloud)
 
 on:
   schedule:
-    # Tous les jours à 07h00 UTC (08h00 heure de Paris en hiver / 09h00 en été)
-    - cron: '0 7 * * *'
+    # Mardi, jeudi et samedi à 07h00 UTC (08h00 heure de Paris en hiver / 09h00 en été)
+    - cron: '0 7 * * 2,4,6'
   workflow_dispatch:
     inputs:
       course:
