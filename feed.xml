@@ -11,6 +11,28 @@
       <itunes:category text="Medicine" />
     </itunes:category>
     <item>
+      <title>Immunologie Hebdo - Semaine 51 (21/12/2026)</title>
+      <description>## Synthèse de la veille scientifique — Immunologie clinique, IEI &amp; Maladies auto-inflammatoires
+
+Après application stricte du filtre éditorial (revues à haut facteur d'impact &gt; 10 et revues spécialisées de référence en IEI), **trois publications majeures** se distinguent cette semaine, illustrant trois axes clés de notre discipline :
+
+### 1. Maladies auto-inflammatoires monogéniques : de la génétique fondatrice aux nouvelles cibles thérapeutiques
+- **DIRA (*Journal of Human Immunity*)** : Une étude nationale brésilienne met en évidence deux allèles récurrents d'*IL1RN* regroupés dans une fenêtre de 95 nucléotides expliquant 100 % des cas de la cohorte. Elle rappelle la létalité absolue en l'absence de blocage de l'IL-1, les pièges diagnostiques avec l'AJI systémique, et apporte des données rassurantes sur l'innocuité vaccinale (y compris anti-SARS-CoV-2) sous anti-IL-1.
+- **FMF &amp; NLRP1 (*Journal of Clinical Immunology*)** : Une étude mécanistique démontre que l'inflammasome **NLRP1** coopère directement avec l'inflammasome pyrine (*MEFV*) pour amplifier la sécrétion d'IL-18 et la pyroptose. L'extinction de *NLRP1* réduit le phénotype pro-inflammatoire dans les cellules de patients, positionnant l'axe **NLRP1/IL-18** comme une nouvelle cible potentielle dans les FMF résistantes à la colchicine ou aux anti-IL-1.
+
+### 2. Prédisposition oncologique constitutionnelle : convergence entre réparation de l'ADN (Fanconi) et IEI
+- **Cancer bronchique du sujet jeune (*Journal of Thoracic Oncology*, IF ~21)** : Sur plus de 6 500 patients séquencés (WGS/WES), la survenue précoce (&lt; 45 ans) d'un cancer du poumon est associée à un excès de variants germinaux pathogènes dans la voie de l'**anémie de Fanconi** (*BRIP1* notamment) ainsi qu'à un signal exploratoire d'enrichissement dans les voies des **erreurs innées de l'immunité** (déficits humoraux et système du complément). Ces données rappellent l'interface étroite entre instabilité génomique, immunosurveillance et risque tumoral solide dans les IEI.</description>
+      <pubDate>Mon, 21 Dec 2026 07:06:20 +0000</pubDate>
+      <guid>https://f-bm.github.io/immunology-curator/archives/episode_2026-W51.mp3</guid>
+      <enclosure url="https://f-bm.github.io/immunology-curator/archives/episode_2026-W51.mp3" length="2169360" type="audio/mpeg" />
+      <itunes:title>Immunologie Hebdo - Semaine 51 (21/12/2026)</itunes:title>
+      <itunes:summary>## Synthèse de la veille scientifique — Immunologie clinique, IEI &amp; Maladies auto-inflammatoires
+
+Après application stricte du filtre éditorial (revues à haut facteur d'impact &gt; 10 et revues spécialisées de référence en IEI), **trois publications majeures** se distinguent cette semaine, illustrant trois axes clés de notre discipline :
+
+### 1. Maladies auto-inflammatoires monogéniques : de la génét</itunes:summary>
+    </item>
+    <item>
       <title>Immunologie Hebdo - Semaine 50 (14/12/2026)</title>
       <description>## Synthèse de la veille immunologique — Tendances majeures de la semaine
 
