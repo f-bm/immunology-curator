@@ -153,8 +153,9 @@
         "anti-IL-6 safety infection CRP suppression diverticular perforation dyslipidemia neutropenia 2020:2026[dp]"
       ],
       "guideline_queries": "fiches CRI tocilizumab sarilumab PNDS artérite cellules géantes ACG sclérodermie PR AJI EULAR",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2026-12-22",
+      "verified_pmids": 28
     },
     {
       "num": "09",
