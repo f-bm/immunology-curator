@@ -172,8 +172,9 @@
         "IL-1 blockade efficacy resistance safety pharmacokinetics clinical trials 2021:2026[dp]"
       ],
       "guideline_queries": "fiches CRI anakinra canakinumab PNDS FMF CAPS TRAPS MKD maladie de Still EULAR PReS 2024",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2026-12-24",
+      "verified_pmids": 20
     },
     {
       "num": "10",
