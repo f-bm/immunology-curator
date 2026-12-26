@@ -191,8 +191,9 @@
         "bimekizumab IL-17A IL-17F dual inhibition mirikizumab guselkumab clinical trials 2022:2026[dp]"
       ],
       "guideline_queries": "fiches CRI anti-IL-17 anti-IL-23 sécukinumab ixékizumab bimékizumab guselkumab risankizumab EULAR GRAPPA SFR",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2026-12-26",
+      "verified_pmids": 28
     },
     {
       "num": "11",
