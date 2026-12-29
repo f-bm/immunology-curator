@@ -210,8 +210,9 @@
         "anifrolumab litifilimab daxdilimab pDC interferon pathway autoimmune diseases safety herpes zoster 2022:2026[dp]"
       ],
       "guideline_queries": "fiches CRI anifrolumab PNDS lupus systémique interféronopathies de type I SAVI AGS émapalumab HLH EULAR 2023 2025",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2026-12-29",
+      "verified_pmids": 28
     },
     {
       "num": "12",
