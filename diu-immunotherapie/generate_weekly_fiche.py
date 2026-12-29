@@ -3,9 +3,9 @@
 DIU Immunothérapies ciblées des maladies inflammatoires et auto-immunes (2026-2027)
 Orchestrateur hebdomadaire de Deep Research Multi-Agents :
   - Stage 0 : Récupération d'un corpus PubMed vérifié (NCBI E-utilities, JIF Clarivate > 4)
-  - Stage 1 : 4 sous-agents spécialisés en parallèle via Gemini Interactions API (v1/interactions)
-              avec Google Search grounding (PubMed JIF > 4 + PNDS français / HAS / CRI / EULAR / ACR / CRAT)
-  - Stage 2 : Agent Synthétiseur Maître (gemini-4-carbon -> fallback) fusionnant les 4 dossiers
+  - Stage 1 : 4 sous-agents spécialisés en parallèle via Gemini Interactions API (v1/interactions,
+              gemini-helium -> repli) avec Google Search grounding (PubMed JIF > 4 + PNDS français / HAS / CRI / EULAR / ACR / CRAT)
+  - Stage 2 : Agent Synthétiseur Maître (gemini-4-neon -> gemini-4-carbon -> gemini-helium -> repli) fusionnant les 4 dossiers
               en une fiche clinique exhaustive structurée selon le gabarit (general / mechanism / pathology)
               avec TL;DR, tableaux comparatifs, 2 schémas Mermaid, 6 perles, 5 QCM examen,
               tableau d'audit bibliométrique JIF > 4 et références PMID vérifiées
@@ -57,7 +57,11 @@ NOTION_TOKEN = (
     os.environ.get("NOTION_API_KEY") or os.environ.get("NOTION_TOKEN") or ""
 ).strip()
 
-COURSE_MODELS_PRIORITY = [
+# Option B (Hybride) :
+# - Stage 1 (4 sous-agents parallèles) : Gemini Helium en #1, puis Neon / Carbon en repli
+# - Stage 2 (Synthétiseur Maître) : Gemini 4 Neon / Carbon en #1/#2, puis Helium en repli
+SUBAGENT_MODELS = [
+    "gemini-helium",
     "gemini-4-neon",
     "gemini-4-carbon",
     "gemini-pro-latest",
@@ -66,8 +70,18 @@ COURSE_MODELS_PRIORITY = [
     "gemini-3.1-flash-lite",
 ]
 
-SUBAGENT_MODELS = list(COURSE_MODELS_PRIORITY)
-SYNTH_MODELS = list(COURSE_MODELS_PRIORITY)
+SYNTH_MODELS = [
+    "gemini-4-neon",
+    "gemini-4-carbon",
+    "gemini-helium",
+    "gemini-pro-latest",
+    "gemini-flash-latest",
+    "gemini-3.8-flash",
+    "gemini-3.1-flash-lite",
+]
+
+# Modèles compatibles avec generation_config.thinking_level (hors préfixe gemini-4)
+THINKING_LEVEL_MODELS = {"gemini-helium"}
 
 # Alias disponibles uniquement sur l'endpoint v1beta
 V1BETA_ONLY_MODELS = {"gemini-pro-latest", "gemini-flash-latest"}
@@ -161,16 +175,19 @@ def call_gemini_interactions(
             headers["Api-Revision"] = "2026-05-20"
 
         for attempt in range(2):
-            gen_cfg = {"temperature": temperature}
-            if model.startswith("gemini-4"):
+            gen_cfg = {}
+            if model.startswith("gemini-4") or model in THINKING_LEVEL_MODELS:
                 gen_cfg["thinking_level"] = thinking_level
+            elif temperature is not None:
+                gen_cfg["temperature"] = temperature
             payload = {
                 "model": model,
                 "input": prompt,
                 "background": True,
                 "store": True,
-                "generation_config": gen_cfg,
             }
+            if gen_cfg:
+                payload["generation_config"] = gen_cfg
             if system_instruction:
                 payload["system_instruction"] = system_instruction
             if use_search:
@@ -1022,6 +1039,7 @@ def run_course(item: dict, queue: dict, dry_run: bool = False):
                 0.2,
                 240,
                 name,
+                "high",
             ): name
             for name, prompt in tasks
         }
@@ -1044,6 +1062,7 @@ def run_course(item: dict, queue: dict, dry_run: bool = False):
         temperature=0.15,
         timeout=300,
         label="Master_Synthesizer",
+        thinking_level="medium",
     )
     # Nettoyage éventuel d'un bloc ```markdown englobant
     fiche_md = re.sub(r"^```(?:markdown|md)?\s*\n", "", fiche_md.strip())
