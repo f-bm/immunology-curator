@@ -229,8 +229,9 @@
         "obinutuzumab lupus nephritis REGENCY belimumab daratumumab B-cell depletion resistance tissue-resident B cells 2023:2026[dp]"
       ],
       "guideline_queries": "fiches CRI rituximab bélimumab PNDS vascularites ANCA lupus Sjögren ESCMID ESGICH VHB hypogammaglobulinémie",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2026-12-31",
+      "verified_pmids": 28
     },
     {
       "num": "13",
