@@ -248,8 +248,9 @@
         "OX40 OX40L ICOS costimulatory pathways targeted immunotherapy autoimmune inflammatory diseases 2022:2026[dp]"
       ],
       "guideline_queries": "fiches CRI abatacept recommandations SFR EULAR polyarthrite rhumatoïde AJI haploinsuffisance CTLA4 LRBA",
-      "status": "pending",
-      "completed_at": null
+      "status": "done",
+      "completed_at": "2027-01-02",
+      "verified_pmids": 25
     },
     {
       "num": "14",
